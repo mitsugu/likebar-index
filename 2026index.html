@@ -1,0 +1,1791 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The road Orz passed by — 2026 年インデックス</title>
+  <meta name="description" content="The road Orz passed by の 2026 年エントリー（公開中 195 件）をカテゴリ・月・シリーズ・キーワードで探せる年間インデックス。">
+  <!-- 配置先に合わせて必要に応じて有効化・パス調整してください -->
+  <!-- <link rel="icon" href="../icons/dj01.svg" type="image/svg+xml"> -->
+  <!-- <link rel="stylesheet" type="text/css" href="../index.css"> -->
+  <!--
+    ※ URL について:
+       本ファイルのリンクは https://orzbruford.jp/ を基準に出力しています。
+       mitsugu.github.io/likebar/ 側と共通の相対パスで運用する場合は、
+       https://orzbruford.jp/ を ../ (2026/index.html 配置時) または ./ (ルート直下配置時)
+       へ一括置換してください。
+  -->
+  <style>
+    :root {
+      --bg: #f6f8f9;
+      --surface: #ffffff;
+      --surface-alt: #eef3f5;
+      --text: #1c2830;
+      --muted: #52646f;
+      --border: #d4dfe5;
+      --accent: #1b5e70;
+      --accent-soft: #e2f0f4;
+      --accent-hover: #134654;
+      --badge-verified-bg: #e3f4ec;
+      --badge-verified-fg: #145a3a;
+      --badge-prov-bg: #fdf1e2;
+      --badge-prov-fg: #8c4f0a;
+      --badge-series-bg: #edf1f4;
+      --badge-series-fg: #344955;
+      --shadow: 0 1px 3px rgba(20, 40, 50, 0.06);
+      --radius: 8px;
+      --max-w: 1020px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #11181c;
+        --surface: #182228;
+        --surface-alt: #202d35;
+        --text: #e6eef2;
+        --muted: #98aeb9;
+        --border: #2c3e48;
+        --accent: #5db2c7;
+        --accent-soft: #1a3742;
+        --accent-hover: #81c7d8;
+        --badge-verified-bg: #173a2c;
+        --badge-verified-fg: #7de0b1;
+        --badge-prov-bg: #3d2c15;
+        --badge-prov-fg: #f4be75;
+        --badge-series-bg: #23333c;
+        --badge-series-fg: #bdd0da;
+        --shadow: none;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", "Meiryo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus-visible {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .wrap {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+
+    header.site-header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .eyebrow {
+      margin: 0 0 4px;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.55rem;
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .stat-card {
+      background: var(--surface-alt);
+      border-radius: 6px;
+      padding: 10px 12px;
+    }
+
+    .stat-label {
+      display: block;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .stat-value {
+      display: block;
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .month-chart-title {
+      margin: 0 0 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .month-chart {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 6px;
+      align-items: end;
+    }
+
+    .month-bar-btn {
+      appearance: none;
+      border: 1px solid transparent;
+      background: transparent;
+      color: inherit;
+      padding: 4px 2px;
+      border-radius: 4px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font: inherit;
+    }
+
+    .month-bar-btn:hover,
+    .month-bar-btn:focus-visible {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      outline: none;
+    }
+
+    .month-bar-btn.is-active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .month-bar-count {
+      font-size: 11px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .month-bar-track {
+      width: 100%;
+      max-width: 34px;
+      height: 54px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .month-bar-fill {
+      display: block;
+      width: 100%;
+      background: var(--accent);
+      border-radius: 3px 3px 0 0;
+      min-height: 4px;
+      opacity: 0.85;
+    }
+
+    .month-bar-label {
+      font-size: 11px;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .controls {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+
+    .controls-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      align-items: end;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .field-search {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 640px) {
+      .field-search {
+        grid-column: span 1;
+      }
+      .month-chart {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+      }
+      .entry-item {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+    }
+
+    .field label {
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .field input,
+    .field select {
+      font: inherit;
+      font-size: 14px;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--text);
+      width: 100%;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: 2px solid var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .status-text {
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .btn-reset {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font: inherit;
+      font-size: 13px;
+      padding: 5px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .btn-reset:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .cat-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .cat-pill {
+      font-size: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 10px;
+      color: var(--text);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .cat-pill:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      text-decoration: none;
+    }
+
+    .pill-count {
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      font-size: 11px;
+    }
+
+    .cat-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .cat-section[hidden] {
+      display: none;
+    }
+
+    .cat-header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+    }
+
+    .cat-header h2 {
+      margin: 0 0 4px;
+      font-size: 1.12rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .cat-count {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cat-desc {
+      margin: 0;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .entry-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .entry-item {
+      display: grid;
+      grid-template-columns: 126px 1fr;
+      gap: 10px;
+      padding: 7px 4px;
+      border-bottom: 1px dashed var(--border);
+      align-items: baseline;
+    }
+
+    .entry-item:last-child {
+      border-bottom: none;
+    }
+
+    .entry-item[hidden] {
+      display: none;
+    }
+
+    .entry-date {
+      font-size: 13px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+
+    .entry-main {
+      min-width: 0;
+      word-break: break-word;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      line-height: 1.3;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-left: 5px;
+      vertical-align: baseline;
+      white-space: nowrap;
+    }
+
+    .badge-series {
+      background: var(--badge-series-bg);
+      color: var(--badge-series-fg);
+    }
+
+    .badge-verified {
+      background: var(--badge-verified-bg);
+      color: var(--badge-verified-fg);
+    }
+
+    .badge-provisional {
+      background: var(--badge-prov-bg);
+      color: var(--badge-prov-fg);
+    }
+
+    .chrono-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .chrono-wrap[hidden] {
+      display: none;
+    }
+
+    .empty-msg {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .empty-msg[hidden] {
+      display: none;
+    }
+
+    .legend {
+      font-size: 12px;
+      color: var(--muted);
+      margin: 0 0 18px;
+    }
+
+    .footer-area {
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    ul.footer {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 16px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header class="site-header">
+      <p class="eyebrow">The road Orz passed by</p>
+      <h1>2026 年エントリー年間インデックス</h1>
+      <p class="subtitle">公開中 195 件を 10 カテゴリに整理しました。キーワード・月・シリーズ・表示順で絞り込めます（JavaScript 無効環境でも全件閲覧可能）。</p>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">公開エントリー合計</span>
+          <span class="stat-value">195 件</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Dive # 付き / 番号なし</span>
+          <span class="stat-value">174 / 21</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">分類カテゴリ</span>
+          <span class="stat-value">10</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">本文確認済 / 仮分類</span>
+          <span class="stat-value">8 / 17</span>
+        </div>
+      </div>
+
+      <p class="month-chart-title">月別件数（クリックでその月に絞り込み）</p>
+      <div class="month-chart" role="group" aria-label="月別エントリー件数">
+        <button type="button" class="month-bar-btn" data-month-pick="2026-01" title="1月: 30件（クリックで絞り込み）" aria-label="1月 30件で絞り込み">
+          <span class="month-bar-count">30</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:100.0%"></span></span>
+          <span class="month-bar-label">01月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-02" title="2月: 17件（クリックで絞り込み）" aria-label="2月 17件で絞り込み">
+          <span class="month-bar-count">17</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:56.7%"></span></span>
+          <span class="month-bar-label">02月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-03" title="3月: 11件（クリックで絞り込み）" aria-label="3月 11件で絞り込み">
+          <span class="month-bar-count">11</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:36.7%"></span></span>
+          <span class="month-bar-label">03月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-04" title="4月: 3件（クリックで絞り込み）" aria-label="4月 3件で絞り込み">
+          <span class="month-bar-count">3</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:10.0%"></span></span>
+          <span class="month-bar-label">04月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-05" title="5月: 11件（クリックで絞り込み）" aria-label="5月 11件で絞り込み">
+          <span class="month-bar-count">11</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:36.7%"></span></span>
+          <span class="month-bar-label">05月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-06" title="6月: 11件（クリックで絞り込み）" aria-label="6月 11件で絞り込み">
+          <span class="month-bar-count">11</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:36.7%"></span></span>
+          <span class="month-bar-label">06月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-07" title="7月: 19件（クリックで絞り込み）" aria-label="7月 19件で絞り込み">
+          <span class="month-bar-count">19</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:63.3%"></span></span>
+          <span class="month-bar-label">07月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-08" title="8月: 23件（クリックで絞り込み）" aria-label="8月 23件で絞り込み">
+          <span class="month-bar-count">23</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:76.7%"></span></span>
+          <span class="month-bar-label">08月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-09" title="9月: 15件（クリックで絞り込み）" aria-label="9月 15件で絞り込み">
+          <span class="month-bar-count">15</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:50.0%"></span></span>
+          <span class="month-bar-label">09月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-10" title="10月: 17件（クリックで絞り込み）" aria-label="10月 17件で絞り込み">
+          <span class="month-bar-count">17</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:56.7%"></span></span>
+          <span class="month-bar-label">10月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-11" title="11月: 26件（クリックで絞り込み）" aria-label="11月 26件で絞り込み">
+          <span class="month-bar-count">26</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:86.7%"></span></span>
+          <span class="month-bar-label">11月</span>
+        </button>
+        <button type="button" class="month-bar-btn" data-month-pick="2026-12" title="12月: 12件（クリックで絞り込み）" aria-label="12月 12件で絞り込み">
+          <span class="month-bar-count">12</span>
+          <span class="month-bar-track"><span class="month-bar-fill" style="height:40.0%"></span></span>
+          <span class="month-bar-label">12月</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="絞り込み条件" id="controls-panel" hidden>
+      <div class="controls-grid">
+        <div class="field field-search">
+          <label for="f-q">キーワード検索（タイトル・日付・#番号・シリーズ）</label>
+          <input type="search" id="f-q" placeholder="例: 住崎 / バディダイブ / #241 / 絵日記">
+        </div>
+        <div class="field">
+          <label for="f-cat">カテゴリ</label>
+          <select id="f-cat">
+            <option value="">すべてのカテゴリ（10）</option><option value="1">1. 安全論・事故／インシデント解析・生理・認知飽和 (37)</option><option value="2">2. 業界構造・指導団体・インストラクター論・ダイバー観 (35)</option><option value="3">3. 個人史・回想・師匠や仲間との記憶 (27)</option><option value="4">4. バディダイブ・講習・スキル・潜り方 (9)</option><option value="5">5. 串本日記・現地活動・再トレーニング・アダプティブ・イベント (22)</option><option value="6">6. 絵日記シリーズ (10)</option><option value="7">7. 器材・電子デバイス・資料・自作サイト／ツール (11)</option><option value="8">8. AI 創作・キャラクター・人物像の整理 (8)</option><option value="9">9. 内省・節目の宣言・対人・心境メモ (24)</option><option value="10">10. サイト運営・医療記録・日常・読書・その他 (12)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-month">月</label>
+          <select id="f-month">
+            <option value="">すべての月（1〜12月）</option><option value="2026-01">01 月 (30)</option><option value="2026-02">02 月 (17)</option><option value="2026-03">03 月 (11)</option><option value="2026-04">04 月 (3)</option><option value="2026-05">05 月 (11)</option><option value="2026-06">06 月 (11)</option><option value="2026-07">07 月 (19)</option><option value="2026-08">08 月 (23)</option><option value="2026-09">09 月 (15)</option><option value="2026-10">10 月 (17)</option><option value="2026-11">11 月 (26)</option><option value="2026-12">12 月 (12)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-series">シリーズ・連作</label>
+          <select id="f-series">
+            <option value="">すべてのシリーズ</option><option value="ダイバーとしての個人史">ダイバーとしての個人史 (12)</option><option value="串本日記 202602">串本日記 202602 (11)</option><option value="絵日記">絵日記 (10)</option><option value="住崎インシデント">住崎インシデント (8)</option><option value="医療・手術・診断書">医療・手術・診断書 (6)</option><option value="漂流対策電子デバイス">漂流対策電子デバイス (4)</option><option value="インストラクターの仕事とは">インストラクターの仕事とは (4)</option><option value="我妻さん記事への所感">我妻さん記事への所感 (3)</option><option value="人物像の整理">人物像の整理 (2)</option><option value="ダイビングは廃れてるの？">ダイビングは廃れてるの？ (2)</option><option value="フルフェイスマスク">フルフェイスマスク (2)</option><option value="エアーステーション">エアーステーション (2)</option><option value="知恵袋回答">知恵袋回答 (2)</option><option value="ダイバーの定義について">ダイバーの定義について (2)</option><option value="11日の串本での事故">11日の串本での事故 (2)</option><option value="認知飽和序説">認知飽和序説 (2)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-dive">Dive 番号</label>
+          <select id="f-dive">
+            <option value="">すべて</option>
+            <option value="1">番号あり (174)</option>
+            <option value="0">番号なし (21)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-verify">分類ステータス</label>
+          <select id="f-verify">
+            <option value="">すべて</option>
+            <option value="確認済">確認済 (8)</option>
+            <option value="確定">確定 (170)</option>
+            <option value="仮">仮分類 (17)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-view">表示順</label>
+          <select id="f-view">
+            <option value="category">カテゴリ別</option>
+            <option value="desc">時系列（新しい順）</option>
+            <option value="asc">時系列（古い順）</option>
+          </select>
+        </div>
+      </div>
+      <div class="controls-bar">
+        <span class="status-text" id="result-status">表示中: 195 / 195 件</span>
+        <button type="button" class="btn-reset" id="btn-reset">条件をリセット</button>
+      </div>
+    </section>
+
+    <p class="legend">
+      ※ 日付横の曜日は暦上の実曜日を表示しています。6 月分のリンクは <code>202606/</code> に補正済みです。
+      <span class="badge badge-verified">確認済</span> は本文・タグを確認済み、
+      <span class="badge badge-provisional">仮</span> は本文未取得のためタイトルからの仮分類です。
+    </p>
+
+    <nav class="cat-nav" id="cat-nav" aria-label="カテゴリジャンプ">
+        <a href="#cat-1" class="cat-pill" data-cat-jump="1">1. 安全論・事故／インシデント解析・生理・認知飽和 <span class="pill-count">37</span></a>
+        <a href="#cat-2" class="cat-pill" data-cat-jump="2">2. 業界構造・指導団体・インストラクター論・ダイバー観 <span class="pill-count">35</span></a>
+        <a href="#cat-3" class="cat-pill" data-cat-jump="3">3. 個人史・回想・師匠や仲間との記憶 <span class="pill-count">27</span></a>
+        <a href="#cat-4" class="cat-pill" data-cat-jump="4">4. バディダイブ・講習・スキル・潜り方 <span class="pill-count">9</span></a>
+        <a href="#cat-5" class="cat-pill" data-cat-jump="5">5. 串本日記・現地活動・再トレーニング・アダプティブ・イベント <span class="pill-count">22</span></a>
+        <a href="#cat-6" class="cat-pill" data-cat-jump="6">6. 絵日記シリーズ <span class="pill-count">10</span></a>
+        <a href="#cat-7" class="cat-pill" data-cat-jump="7">7. 器材・電子デバイス・資料・自作サイト／ツール <span class="pill-count">11</span></a>
+        <a href="#cat-8" class="cat-pill" data-cat-jump="8">8. AI 創作・キャラクター・人物像の整理 <span class="pill-count">8</span></a>
+        <a href="#cat-9" class="cat-pill" data-cat-jump="9">9. 内省・節目の宣言・対人・心境メモ <span class="pill-count">24</span></a>
+        <a href="#cat-10" class="cat-pill" data-cat-jump="10">10. サイト運営・医療記録・日常・読書・その他 <span class="pill-count">12</span></a>
+    </nav>
+
+    <div id="category-container">
+      <section class="cat-section" id="cat-1" data-cat-section="1">
+        <div class="cat-header">
+          <h2>1. 安全論・事故／インシデント解析・生理・認知飽和 <span class="cat-count" data-cat-count="1">37 件</span></h2>
+          <p class="cat-desc">住崎インシデントの検証、事故報告書、認知飽和シリーズ、レスキュー、フルフェイスマスク、エア切れや文献紹介など。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="17" data-date="2026-01-19" data-month="2026-01" data-cat="1" data-series="住崎インシデント" data-dive="1" data-verify="確定" data-search="2026-01-19 #114 dive #114 1999 年 3 月 21 日 和歌山県串本町住崎のこと 安全論・事故／インシデント解析・生理・認知飽和 住崎インシデント ">
+            <time class="entry-date" datetime="2026-01-19">2026-01-19 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/19.html#2026011901">dive #114 1999 年 3 月 21 日 和歌山県串本町住崎のこと</a> <span class="badge badge-series">住崎インシデント</span></div>
+          </li>
+          <li class="entry-item" data-id="22" data-date="2026-01-24" data-month="2026-01" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-01-24 #119 dive #119 【試論】レスキューコースとは 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-01-24">2026-01-24 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/24.html#2026012401">dive #119 【試論】レスキューコースとは</a></div>
+          </li>
+          <li class="entry-item" data-id="38" data-date="2026-02-08" data-month="2026-02" data-cat="1" data-series="住崎インシデント" data-dive="1" data-verify="確定" data-search="2026-02-08 #129 dive #129 1999 年 3 月 21 日住崎ふたたび 安全論・事故／インシデント解析・生理・認知飽和 住崎インシデント ">
+            <time class="entry-date" datetime="2026-02-08">2026-02-08 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/08.html#2026020801">Dive #129 1999 年 3 月 21 日住崎ふたたび</a> <span class="badge badge-series">住崎インシデント</span></div>
+          </li>
+          <li class="entry-item" data-id="56" data-date="2026-03-15" data-month="2026-03" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-03-15 #144 dive #144 自分自身の分析から始まりビギナーダイバーを取り巻く環境と構造的課題について 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-03-15">2026-03-15 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/15.html#2026031501">Dive #144 自分自身の分析から始まりビギナーダイバーを取り巻く環境と構造的課題について</a></div>
+          </li>
+          <li class="entry-item" data-id="58" data-date="2026-03-25" data-month="2026-03" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-03-25 #146 dive #146 シャローウォーターブラックアウトその後 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-03-25">2026-03-25 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/25.html#2026032501">Dive #146 シャローウォーターブラックアウトその後</a></div>
+          </li>
+          <li class="entry-item" data-id="61" data-date="2026-04-05" data-month="2026-04" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-04-05 #149 dive #149 タンクバルブ絡みのトラブル 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-04-05">2026-04-05 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202604/05.html#2026040501">Dive #149 タンクバルブ絡みのトラブル</a></div>
+          </li>
+          <li class="entry-item" data-id="62" data-date="2026-04-09" data-month="2026-04" data-cat="1" data-series="住崎インシデント" data-dive="1" data-verify="確定" data-search="2026-04-09 #150 dive #150 1999 年 3 月 21 日串本住崎でのぼく自身が関係する重大インシデントの解析スナップショット 安全論・事故／インシデント解析・生理・認知飽和 住崎インシデント ">
+            <time class="entry-date" datetime="2026-04-09">2026-04-09 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202604/09.html#2026040901">Dive #150 1999 年 3 月 21 日串本住崎でのぼく自身が関係する重大インシデントの解析スナップショット</a> <span class="badge badge-series">住崎インシデント</span></div>
+          </li>
+          <li class="entry-item" data-id="67" data-date="2026-05-04" data-month="2026-05" data-cat="1" data-series="フルフェイスマスク" data-dive="1" data-verify="確定" data-search="2026-05-04 #153 dive #153 「息継ぎなしで潜れるマスク」は本当に安全？ 安全論・事故／インシデント解析・生理・認知飽和 フルフェイスマスク dive番号重複(#153)" title="Dive番号重複(#153)">
+            <time class="entry-date" datetime="2026-05-04">2026-05-04 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/04.html#2026050401">Dive #153 「息継ぎなしで潜れるマスク」は本当に安全？</a> <span class="badge badge-series">フルフェイスマスク</span></div>
+          </li>
+          <li class="entry-item" data-id="70" data-date="2026-05-12" data-month="2026-05" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-05-12 #156 dive #156 ダニング＝クルーガー曲線とダイバー 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-05-12">2026-05-12 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/12.html#2026051201">Dive #156 ダニング＝クルーガー曲線とダイバー</a></div>
+          </li>
+          <li class="entry-item" data-id="73" data-date="2026-05-16" data-month="2026-05" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-05-16 #159 dive #159 今のダイバーは緊急スイミングアセントができないが、それは彼らが悪いわけでなないという話 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-05-16">2026-05-16 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/16.html#2026051601">Dive #159 今のダイバーは緊急スイミングアセントができないが、それは彼らが悪いわけでなないという話</a></div>
+          </li>
+          <li class="entry-item" data-id="79" data-date="2026-06-10" data-month="2026-06" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-06-10 #165 dive #165 エントリー準備中の意図しない落水及び呼吸ガス供給不能状態に関するインシデント報告書 安全論・事故／インシデント解析・生理・認知飽和  元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-10">2026-06-10 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/10.html#2026061001">Dive #165 エントリー準備中の意図しない落水及び呼吸ガス供給不能状態に関するインシデント報告書</a></div>
+          </li>
+          <li class="entry-item" data-id="80" data-date="2026-06-13" data-month="2026-06" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-06-13 #166 dive #166 エントリー可否判断と認知飽和 安全論・事故／インシデント解析・生理・認知飽和  元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-13">2026-06-13 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/13.html#2026061301">Dive #166 エントリー可否判断と認知飽和</a></div>
+          </li>
+          <li class="entry-item" data-id="81" data-date="2026-06-15" data-month="2026-06" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-06-15 #167 dive #167 和歌山県串本町 浅地 インシデント報告書 安全論・事故／インシデント解析・生理・認知飽和  元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-15">2026-06-15 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/15.html#2026061501">Dive #167 和歌山県串本町 浅地 インシデント報告書</a></div>
+          </li>
+          <li class="entry-item" data-id="86" data-date="2026-06-25" data-month="2026-06" data-cat="1" data-series="住崎インシデント" data-dive="1" data-verify="確定" data-search="2026-06-25 #172 dive #172 未知の無呼吸状態への耐性の形成と 1999 年住崎の追加検討 安全論・事故／インシデント解析・生理・認知飽和 住崎インシデント 元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-25">2026-06-25 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/25.html#2026062501">Dive #172 未知の無呼吸状態への耐性の形成と 1999 年住崎の追加検討</a> <span class="badge badge-series">住崎インシデント</span></div>
+          </li>
+          <li class="entry-item" data-id="93" data-date="2026-07-12" data-month="2026-07" data-cat="1" data-series="フルフェイスマスク" data-dive="1" data-verify="確定" data-search="2026-07-12 #175 dive #175 スノーケリング用フルフェイスマスクについて再び 安全論・事故／インシデント解析・生理・認知飽和 フルフェイスマスク ">
+            <time class="entry-date" datetime="2026-07-12">2026-07-12 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/12.html#2026071201">Dive #175 スノーケリング用フルフェイスマスクについて再び</a> <span class="badge badge-series">フルフェイスマスク</span></div>
+          </li>
+          <li class="entry-item" data-id="97" data-date="2026-07-19" data-month="2026-07" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-19 #179 dive #179 安全文化の外側で 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-07-19">2026-07-19 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/19.html#2026071901">Dive #179 安全文化の外側で</a></div>
+          </li>
+          <li class="entry-item" data-id="98" data-date="2026-07-24" data-month="2026-07" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-24 #180 dive #180 レスキュースペシャルティで何をするのか 〜naui の場合〜 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-07-24">2026-07-24 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/24.html#2026072401">Dive #180 レスキュースペシャルティで何をするのか 〜NAUI の場合〜</a></div>
+          </li>
+          <li class="entry-item" data-id="99" data-date="2026-07-25" data-month="2026-07" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-25 #181 dive #181 dive #181 店のシャッターを下ろしてから 〜ダイバーはどこから安心できるか〜 安全論・事故／インシデント解析・生理・認知飽和  タイトル内dive番号二重記載" title="タイトル内Dive番号二重記載">
+            <time class="entry-date" datetime="2026-07-25">2026-07-25 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/25.html#2026072501">Dive #181 Dive #181 店のシャッターを下ろしてから 〜ダイバーはどこから安心できるか〜</a></div>
+          </li>
+          <li class="entry-item" data-id="100" data-date="2026-07-25" data-month="2026-07" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-25 #182 dive #182 安全への願い 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-07-25">2026-07-25 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/25.html#2026072502">Dive #182 安全への願い</a></div>
+          </li>
+          <li class="entry-item" data-id="103" data-date="2026-07-27" data-month="2026-07" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-27 #185 dive #185 いいかげんに危険と安全に関する話から引退したい 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-07-27">2026-07-27 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/27.html#2026072701">Dive #185 いいかげんに危険と安全に関する話から引退したい</a></div>
+          </li>
+          <li class="entry-item" data-id="115" data-date="2026-08-13" data-month="2026-08" data-cat="1" data-series="11日の串本での事故" data-dive="1" data-verify="確定" data-search="2026-08-13 #196 dive #196 11 日の串本での事故について part 1 安全論・事故／インシデント解析・生理・認知飽和 11日の串本での事故 ">
+            <time class="entry-date" datetime="2026-08-13">2026-08-13 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/13.html#2026081301">Dive #196 11 日の串本での事故について Part 1</a> <span class="badge badge-series">11日の串本での事故</span></div>
+          </li>
+          <li class="entry-item" data-id="116" data-date="2026-08-13" data-month="2026-08" data-cat="1" data-series="11日の串本での事故" data-dive="1" data-verify="確定" data-search="2026-08-13 #197 dive #197 11 日の串本での事故について part 2  〜洞窟への違和感〜 安全論・事故／インシデント解析・生理・認知飽和 11日の串本での事故 ">
+            <time class="entry-date" datetime="2026-08-13">2026-08-13 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/13.html#2026081302">Dive #197 11 日の串本での事故について Part 2  〜洞窟への違和感〜</a> <span class="badge badge-series">11日の串本での事故</span></div>
+          </li>
+          <li class="entry-item" data-id="122" data-date="2026-08-18" data-month="2026-08" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-08-18 #202 dive #202 どうしてぼくたちは「何故？」を追求するのか 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-08-18">2026-08-18 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/18.html#2026081801">Dive #202 どうしてぼくたちは「何故？」を追求するのか</a></div>
+          </li>
+          <li class="entry-item" data-id="127" data-date="2026-08-24" data-month="2026-08" data-cat="1" data-series="住崎インシデント" data-dive="1" data-verify="確定" data-search="2026-08-24 #207 dive #207 もしかすると 1995 年の住崎の客観的分析に気持ちがやっと追いついたかも知れない 安全論・事故／インシデント解析・生理・認知飽和 住崎インシデント 年号要確認(住崎: 他記事は1999年、#207は1995年)" title="年号要確認(住崎: 他記事は1999年、#207は1995年)">
+            <time class="entry-date" datetime="2026-08-24">2026-08-24 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/24.html#2026082401">Dive #207 もしかすると 1995 年の住崎の客観的分析に気持ちがやっと追いついたかも知れない</a> <span class="badge badge-series">住崎インシデント</span></div>
+          </li>
+          <li class="entry-item" data-id="128" data-date="2026-08-25" data-month="2026-08" data-cat="1" data-series="住崎インシデント" data-dive="1" data-verify="確定" data-search="2026-08-25 #208 dive #208 1999 年 3 月 21 日和歌山県串本町住崎インシデントの振り返り 安全論・事故／インシデント解析・生理・認知飽和 住崎インシデント ">
+            <time class="entry-date" datetime="2026-08-25">2026-08-25 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/25.html#2026082501">Dive #208 1999 年 3 月 21 日和歌山県串本町住崎インシデントの振り返り</a> <span class="badge badge-series">住崎インシデント</span></div>
+          </li>
+          <li class="entry-item" data-id="129" data-date="2026-08-28" data-month="2026-08" data-cat="1" data-series="認知飽和序説" data-dive="1" data-verify="確定" data-search="2026-08-28 #209 dive #209 認知飽和序説 part 1 〜序章〜 安全論・事故／インシデント解析・生理・認知飽和 認知飽和序説 ">
+            <time class="entry-date" datetime="2026-08-28">2026-08-28 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/28.html#2026082801">Dive #209 認知飽和序説 Part 1 〜序章〜</a> <span class="badge badge-series">認知飽和序説</span></div>
+          </li>
+          <li class="entry-item" data-id="130" data-date="2026-09-04" data-month="2026-09" data-cat="1" data-series="認知飽和序説" data-dive="1" data-verify="確定" data-search="2026-09-04 #210 dive #210 認知飽和序説 part 2 〜認知過負荷とタスク飽和そして認知飽和へ〜 安全論・事故／インシデント解析・生理・認知飽和 認知飽和序説 ">
+            <time class="entry-date" datetime="2026-09-04">2026-09-04 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/04.html#2026090401">Dive #210 認知飽和序説 Part 2 〜認知過負荷とタスク飽和そして認知飽和へ〜</a> <span class="badge badge-series">認知飽和序説</span></div>
+          </li>
+          <li class="entry-item" data-id="135" data-date="2026-09-12" data-month="2026-09" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-12 #215 dive #215 dive #215 understanding scuba diving accident reports by divers alert network 安全論・事故／インシデント解析・生理・認知飽和  タイトル内dive番号二重記載" title="タイトル内Dive番号二重記載">
+            <time class="entry-date" datetime="2026-09-12">2026-09-12 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/12.html#2026091201">Dive #215 Dive #215 Understanding Scuba Diving Accident Reports by Divers Alert Network</a></div>
+          </li>
+          <li class="entry-item" data-id="136" data-date="2026-09-16" data-month="2026-09" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-16 #216 dive #216 障がい者ダイビングと医学的評価と受け入れ側の判断 〜うつ病からスクーバダイビング再開までを例に〜 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-09-16">2026-09-16 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/16.html#2026091601">Dive #216 障がい者ダイビングと医学的評価と受け入れ側の判断 〜うつ病からスクーバダイビング再開までを例に〜</a></div>
+          </li>
+          <li class="entry-item" data-id="142" data-date="2026-09-26" data-month="2026-09" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-26 #222 dive #222 ぼくの事故調査フレームワーク 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-09-26">2026-09-26 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/26.html#2026092601">Dive #222 ぼくの事故調査フレームワーク</a></div>
+          </li>
+          <li class="entry-item" data-id="162" data-date="2026-11-03" data-month="2026-11" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-03 #241 dive #241 伝わらない悩み 〜バルブは全開が合言葉！！〜 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-11-03">2026-11-03 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/03.html#2026110301">Dive #241 伝わらない悩み 〜バルブは全開が合言葉！！〜</a></div>
+          </li>
+          <li class="entry-item" data-id="163" data-date="2026-11-03" data-month="2026-11" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-03 #242 dive #242 注意力が足りないで済ませられない理由 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-11-03">2026-11-03 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/03.html#2026110302">Dive #242 注意力が足りないで済ませられない理由</a></div>
+          </li>
+          <li class="entry-item" data-id="166" data-date="2026-11-05" data-month="2026-11" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-05 #244 dive #244 ぼくにとってのレスキュースキル 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-11-05">2026-11-05 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/05.html#2026110501">Dive #244 ぼくにとってのレスキュースキル</a></div>
+          </li>
+          <li class="entry-item" data-id="185" data-date="2026-11-27" data-month="2026-11" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-27 #261 dive #261 世界で一番有名かも知れないパニックダイバーの動画について 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-11-27">2026-11-27 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/27.html#2026112701">Dive #261 世界で一番有名かも知れないパニックダイバーの動画について</a></div>
+          </li>
+          <li class="entry-item" data-id="187" data-date="2026-11-28" data-month="2026-11" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-28 #263 dive #263 ラッシュガードのダイバーに対する有効性と ipe への影響を考える 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-11-28">2026-11-28 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/28.html#2026112802">Dive #263 ラッシュガードのダイバーに対する有効性と IPE への影響を考える</a></div>
+          </li>
+          <li class="entry-item" data-id="198" data-date="2026-12-27" data-month="2026-12" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-12-27 #272 dive #272 「水深40m・残圧30bar」は生還できるのか？から始まるエア切れ談義 安全論・事故／インシデント解析・生理・認知飽和  ">
+            <time class="entry-date" datetime="2026-12-27">2026-12-27 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/27.html#2026122701">Dive #272 「水深40m・残圧30bar」は生還できるのか？から始まるエア切れ談義</a></div>
+          </li>
+          <li class="entry-item" data-id="199" data-date="2026-12-29" data-month="2026-12" data-cat="1" data-series="" data-dive="1" data-verify="確定" data-search="2026-12-29 #273 dive #273 【文献紹介】ダイバーはなぜ技量に見合わない海へ出てしまうのか 安全論・事故／インシデント解析・生理・認知飽和  元html曜日表記(日)≠実曜日(火)" title="元HTML曜日表記(日)≠実曜日(火)">
+            <time class="entry-date" datetime="2026-12-29">2026-12-29 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/29.html#2026122901">Dive #273 【文献紹介】ダイバーはなぜ技量に見合わない海へ出てしまうのか</a></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cat-section" id="cat-2" data-cat-section="2">
+        <div class="cat-header">
+          <h2>2. 業界構造・指導団体・インストラクター論・ダイバー観 <span class="cat-count" data-cat-count="2">35 件</span></h2>
+          <p class="cat-desc">ダイビング界の環境、指導団体とショップの関係、インストラクターの役割、講習販売、客／ゲストという言葉の方針、SNS・Q&amp;A・ブログへの反応など。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="3" data-date="2026-01-03" data-month="2026-01" data-cat="2" data-series="ダイビングは廃れてるの？" data-dive="1" data-verify="確定" data-search="2026-01-03 #101 dive #101 ダイビングは廃れてるの？ 業界構造・指導団体・インストラクター論・ダイバー観 ダイビングは廃れてるの？ ">
+            <time class="entry-date" datetime="2026-01-03">2026-01-03 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/03.html#2026010301">dive #101 ダイビングは廃れてるの？</a> <span class="badge badge-series">ダイビングは廃れてるの？</span></div>
+          </li>
+          <li class="entry-item" data-id="7" data-date="2026-01-05" data-month="2026-01" data-cat="2" data-series="ダイビングは廃れてるの？" data-dive="1" data-verify="確定" data-search="2026-01-05 #105 dive #105 ダイビングは廃れてるの？ part 2 業界構造・指導団体・インストラクター論・ダイバー観 ダイビングは廃れてるの？ ">
+            <time class="entry-date" datetime="2026-01-05">2026-01-05 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/05.html#2026010501">dive #105 ダイビングは廃れてるの？ part 2</a> <span class="badge badge-series">ダイビングは廃れてるの？</span></div>
+          </li>
+          <li class="entry-item" data-id="15" data-date="2026-01-16" data-month="2026-01" data-cat="2" data-series="我妻さん記事への所感" data-dive="1" data-verify="確定" data-search="2026-01-16 #112 dive #112 padi インストラクターの我妻さんの 15 日のエントリーを読んで 業界構造・指導団体・インストラクター論・ダイバー観 我妻さん記事への所感 ">
+            <time class="entry-date" datetime="2026-01-16">2026-01-16 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/16.html#2026011601">dive #112 padi インストラクターの我妻さんの 15 日のエントリーを読んで</a> <span class="badge badge-series">我妻さん記事への所感</span></div>
+          </li>
+          <li class="entry-item" data-id="18" data-date="2026-01-21" data-month="2026-01" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-01-21 #115 dive #115 レジェンドたちとその次の世代の強さの根源を推察する 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-01-21">2026-01-21 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/21.html#2026012101">dive #115 レジェンドたちとその次の世代の強さの根源を推察する</a></div>
+          </li>
+          <li class="entry-item" data-id="19" data-date="2026-01-22" data-month="2026-01" data-cat="2" data-series="我妻さん記事への所感" data-dive="1" data-verify="確定" data-search="2026-01-22 #116 dive #116 padi インストラクターの我妻さんの 22 日のエントリーを読んで 業界構造・指導団体・インストラクター論・ダイバー観 我妻さん記事への所感 ">
+            <time class="entry-date" datetime="2026-01-22">2026-01-22 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/22.html#2026012201">dive #116 padi インストラクターの我妻さんの 22 日のエントリーを読んで</a> <span class="badge badge-series">我妻さん記事への所感</span></div>
+          </li>
+          <li class="entry-item" data-id="71" data-date="2026-05-14" data-month="2026-05" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-05-14 #157 dive #157 海と責任とプロフェッショナリズム 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-05-14">2026-05-14 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/14.html#2026051401">Dive #157 海と責任とプロフェッショナリズム</a></div>
+          </li>
+          <li class="entry-item" data-id="83" data-date="2026-06-21" data-month="2026-06" data-cat="2" data-series="エアーステーション" data-dive="1" data-verify="確定" data-search="2026-06-21 #169 dive #169 エアーステーションからいろいろ想う 業界構造・指導団体・インストラクター論・ダイバー観 エアーステーション 元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-21">2026-06-21 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/21.html#2026062101">Dive #169 エアーステーションからいろいろ想う</a> <span class="badge badge-series">エアーステーション</span></div>
+          </li>
+          <li class="entry-item" data-id="87" data-date="2026-06-27" data-month="2026-06" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-06-27 #173 dive #173 そもそもぼくたちは好き勝手に潜っているわけではないですよというお話 業界構造・指導団体・インストラクター論・ダイバー観  元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-27">2026-06-27 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/27.html#2026062701">Dive #173 そもそもぼくたちは好き勝手に潜っているわけではないですよというお話</a></div>
+          </li>
+          <li class="entry-item" data-id="94" data-date="2026-07-13" data-month="2026-07" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-13 #176 dive #176 今の沖縄のダイビングシーンって 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-07-13">2026-07-13 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/13.html#2026071301">Dive #176 今の沖縄のダイビングシーンって</a></div>
+          </li>
+          <li class="entry-item" data-id="96" data-date="2026-07-18" data-month="2026-07" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-18 #178 dive #178 潜水指導団体って結局何？ 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-07-18">2026-07-18 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/18.html#2026071801">Dive #178 潜水指導団体って結局何？</a></div>
+          </li>
+          <li class="entry-item" data-id="104" data-date="2026-07-29" data-month="2026-07" data-cat="2" data-series="知恵袋回答" data-dive="1" data-verify="確定" data-search="2026-07-29 #186 dive #186 知恵袋でインストラクターになりたいという若者に答えて 業界構造・指導団体・インストラクター論・ダイバー観 知恵袋回答 ">
+            <time class="entry-date" datetime="2026-07-29">2026-07-29 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/29.html#2026072901">Dive #186 知恵袋でインストラクターになりたいという若者に答えて</a> <span class="badge badge-series">知恵袋回答</span></div>
+          </li>
+          <li class="entry-item" data-id="108" data-date="2026-08-03" data-month="2026-08" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-08-03 #189 dive #189 年間本数自慢に始まり荷重労働の問題について 業界構造・指導団体・インストラクター論・ダイバー観  「荷重労働」表記" title="「荷重労働」表記">
+            <time class="entry-date" datetime="2026-08-03">2026-08-03 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/03.html#2026080301">Dive #189 年間本数自慢に始まり荷重労働の問題について</a></div>
+          </li>
+          <li class="entry-item" data-id="109" data-date="2026-08-04" data-month="2026-08" data-cat="2" data-series="インストラクターの仕事とは" data-dive="1" data-verify="確定" data-search="2026-08-04 #190 dive #190 インストラクターの仕事とは 業界構造・指導団体・インストラクター論・ダイバー観 インストラクターの仕事とは ">
+            <time class="entry-date" datetime="2026-08-04">2026-08-04 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/04.html#2026080401">Dive #190 インストラクターの仕事とは</a> <span class="badge badge-series">インストラクターの仕事とは</span></div>
+          </li>
+          <li class="entry-item" data-id="110" data-date="2026-08-05" data-month="2026-08" data-cat="2" data-series="インストラクターの仕事とは" data-dive="1" data-verify="確定" data-search="2026-08-05 #191 dive #191 インストラクターの仕事とは part 2 〜昨日の反省から考えたこと〜 業界構造・指導団体・インストラクター論・ダイバー観 インストラクターの仕事とは 「インストラクターの仕事とは part 2」重複" title="「インストラクターの仕事とは Part 2」重複">
+            <time class="entry-date" datetime="2026-08-05">2026-08-05 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/05.html#2026080501">Dive #191 インストラクターの仕事とは Part 2 〜昨日の反省から考えたこと〜</a> <span class="badge badge-series">インストラクターの仕事とは</span></div>
+          </li>
+          <li class="entry-item" data-id="111" data-date="2026-08-09" data-month="2026-08" data-cat="2" data-series="ダイバーの定義について" data-dive="1" data-verify="確定" data-search="2026-08-09 #192 dive #192 ダイバーの定義について part 1 業界構造・指導団体・インストラクター論・ダイバー観 ダイバーの定義について ">
+            <time class="entry-date" datetime="2026-08-09">2026-08-09 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/09.html#2026080901">Dive #192 ダイバーの定義について Part 1</a> <span class="badge badge-series">ダイバーの定義について</span></div>
+          </li>
+          <li class="entry-item" data-id="112" data-date="2026-08-10" data-month="2026-08" data-cat="2" data-series="ダイバーの定義について" data-dive="1" data-verify="確定" data-search="2026-08-10 #193 dive #193 ダイバーの定義について part 2 業界構造・指導団体・インストラクター論・ダイバー観 ダイバーの定義について ">
+            <time class="entry-date" datetime="2026-08-10">2026-08-10 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/10.html#2026081001">Dive #193 ダイバーの定義について Part 2</a> <span class="badge badge-series">ダイバーの定義について</span></div>
+          </li>
+          <li class="entry-item" data-id="114" data-date="2026-08-12" data-month="2026-08" data-cat="2" data-series="知恵袋回答" data-dive="1" data-verify="確定" data-search="2026-08-12 #195 dive #195 知恵袋でインストラクターになりたいという高校 2 年生の若者に答えて 業界構造・指導団体・インストラクター論・ダイバー観 知恵袋回答 ">
+            <time class="entry-date" datetime="2026-08-12">2026-08-12 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/12.html#2026081201">Dive #195 知恵袋でインストラクターになりたいという高校 2 年生の若者に答えて</a> <span class="badge badge-series">知恵袋回答</span></div>
+          </li>
+          <li class="entry-item" data-id="121" data-date="2026-08-17" data-month="2026-08" data-cat="2" data-series="インストラクターの仕事とは" data-dive="1" data-verify="確定" data-search="2026-08-17 #201 dive #201 インストラクターの仕事とは part 2 〜ダイバーを支えるとは〜 業界構造・指導団体・インストラクター論・ダイバー観 インストラクターの仕事とは 「インストラクターの仕事とは part 2」重複" title="「インストラクターの仕事とは Part 2」重複">
+            <time class="entry-date" datetime="2026-08-17">2026-08-17 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/17.html#2026081701">Dive #201 インストラクターの仕事とは Part 2 〜ダイバーを支えるとは〜</a> <span class="badge badge-series">インストラクターの仕事とは</span></div>
+          </li>
+          <li class="entry-item" data-id="124" data-date="2026-08-20" data-month="2026-08" data-cat="2" data-series="インストラクターの仕事とは" data-dive="1" data-verify="確定" data-search="2026-08-20 #204 dive #204 インストラクターの仕事とは part 3 〜ダイバーを支えるとは (2)〜 業界構造・指導団体・インストラクター論・ダイバー観 インストラクターの仕事とは ">
+            <time class="entry-date" datetime="2026-08-20">2026-08-20 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/20.html#2026082001">Dive #204 インストラクターの仕事とは Part 3 〜ダイバーを支えるとは (2)〜</a> <span class="badge badge-series">インストラクターの仕事とは</span></div>
+          </li>
+          <li class="entry-item" data-id="126" data-date="2026-08-23" data-month="2026-08" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-08-23 #206 dive #206 串本でドリフト専門店が成り立たない話 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-08-23">2026-08-23 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/23.html#2026082301">Dive #206 串本でドリフト専門店が成り立たない話</a></div>
+          </li>
+          <li class="entry-item" data-id="134" data-date="2026-09-09" data-month="2026-09" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-09 #214 dive #214 ダイビング講習の販売のあり方に関する思考 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-09-09">2026-09-09 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/09.html#2026090901">Dive #214 ダイビング講習の販売のあり方に関する思考</a></div>
+          </li>
+          <li class="entry-item" data-id="139" data-date="2026-09-20" data-month="2026-09" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-20 #219 dive #219 the current world of diving 〜ダイビングが他のレジャーと比べて不利な点〜 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-09-20">2026-09-20 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/20.html#2026092001">Dive #219 The Current World of Diving 〜ダイビングが他のレジャーと比べて不利な点〜</a></div>
+          </li>
+          <li class="entry-item" data-id="140" data-date="2026-09-21" data-month="2026-09" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-21 #220 dive #220 暫定的に、今後原則としてゲスト、お客さんという言葉を使わない方針にした 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-09-21">2026-09-21 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/21.html#2026092101">Dive #220 暫定的に、今後原則としてゲスト、お客さんという言葉を使わない方針にした</a></div>
+          </li>
+          <li class="entry-item" data-id="165" data-date="2026-11-04" data-month="2026-11" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-04 #243 dive #243 そろそろ客って立場のダイバーは準備し始めたほうがいいかも 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-11-04">2026-11-04 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/04.html#2026110402">Dive #243 そろそろ客って立場のダイバーは準備し始めたほうがいいかも</a></div>
+          </li>
+          <li class="entry-item" data-id="167" data-date="2026-11-06" data-month="2026-11" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-06 #245 dive #245 ダイブコンピューターがあるのになぜダイブテーブルの教えてきたのか 業界構造・指導団体・インストラクター論・ダイバー観  「ダイブテーブルの教えてきた」表記" title="「ダイブテーブルの教えてきた」表記">
+            <time class="entry-date" datetime="2026-11-06">2026-11-06 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/06.html#2026110601">Dive #245 ダイブコンピューターがあるのになぜダイブテーブルの教えてきたのか</a></div>
+          </li>
+          <li class="entry-item" data-id="173" data-date="2026-11-18" data-month="2026-11" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-18 #250 dive #250 ダイビングの世界全てに対する憎悪を threads へ書き込んでいる人を見て 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-11-18">2026-11-18 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/18.html#2026111801">Dive #250 ダイビングの世界全てに対する憎悪を threads へ書き込んでいる人を見て</a></div>
+          </li>
+          <li class="entry-item" data-id="174" data-date="2026-11-19" data-month="2026-11" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-19 #251 dive #251 ダイビング初期費用の振り返りとダイビング持続性 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-11-19">2026-11-19 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/19.html#2026111901">Dive #251 ダイビング初期費用の振り返りとダイビング持続性</a></div>
+          </li>
+          <li class="entry-item" data-id="177" data-date="2026-11-22" data-month="2026-11" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-22 #254 dive #254 ダイビングショップは指導団体のフランチャイズチェーンではないですよ？ 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-11-22">2026-11-22 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/22.html#2026112201">Dive #254 ダイビングショップは指導団体のフランチャイズチェーンではないですよ？</a></div>
+          </li>
+          <li class="entry-item" data-id="180" data-date="2026-11-24" data-month="2026-11" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-24 #257 dive #257 フォーメーションシステムについて 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-11-24">2026-11-24 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/24.html#2026112402">Dive #257 フォーメーションシステムについて</a></div>
+          </li>
+          <li class="entry-item" data-id="181" data-date="2026-11-24" data-month="2026-11" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-24 #258 dive #258 客なのにスタッフとして利用される問題 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-11-24">2026-11-24 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/24.html#2026112403">Dive #258 客なのにスタッフとして利用される問題</a></div>
+          </li>
+          <li class="entry-item" data-id="183" data-date="2026-11-24" data-month="2026-11" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-24 #260 dive #260 俳優の木村文乃さんがレクリエーショナルダイビングプロフェッショナルへの意欲を見せていらっしゃるらしい 業界構造・指導団体・インストラクター論・ダイバー観  dive番号重複(#260)" title="Dive番号重複(#260)">
+            <time class="entry-date" datetime="2026-11-24">2026-11-24 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/24.html#2026112405">Dive #260 俳優の木村文乃さんがレクリエーショナルダイビングプロフェッショナルへの意欲を見せていらっしゃるらしい</a></div>
+          </li>
+          <li class="entry-item" data-id="184" data-date="2026-11-26" data-month="2026-11" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-26 #260 dive #260 ディープダイブに対するぼくの本音 業界構造・指導団体・インストラクター論・ダイバー観  dive番号重複(#260)" title="Dive番号重複(#260)">
+            <time class="entry-date" datetime="2026-11-26">2026-11-26 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/26.html#2026112601">Dive #260 ディープダイブに対するぼくの本音</a></div>
+          </li>
+          <li class="entry-item" data-id="191" data-date="2026-12-08" data-month="2026-12" data-cat="2" data-series="エアーステーション" data-dive="1" data-verify="確定" data-search="2026-12-08 #267 dive #267 エアーステーション再び 業界構造・指導団体・インストラクター論・ダイバー観 エアーステーション ">
+            <time class="entry-date" datetime="2026-12-08">2026-12-08 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/08.html#2026120801">Dive #267 エアーステーション再び</a> <span class="badge badge-series">エアーステーション</span></div>
+          </li>
+          <li class="entry-item" data-id="193" data-date="2026-12-10" data-month="2026-12" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-12-10 #268 dive #268 インストラクターをインストラクターとして使っていいのよ？の話 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-12-10">2026-12-10 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/10.html#2026121001">Dive #268 インストラクターをインストラクターとして使っていいのよ？の話</a></div>
+          </li>
+          <li class="entry-item" data-id="196" data-date="2026-12-14" data-month="2026-12" data-cat="2" data-series="" data-dive="1" data-verify="確定" data-search="2026-12-14 #271 dive #271 今こそ自らに問おう！！誰が自分に何をしてくれるのかではなく自分が誰に何をなすことができるのかを！！ 業界構造・指導団体・インストラクター論・ダイバー観  ">
+            <time class="entry-date" datetime="2026-12-14">2026-12-14 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/14.html#2026121401">Dive #271 今こそ自らに問おう！！誰が自分に何をしてくれるのかではなく自分が誰に何をなすことができるのかを！！</a></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cat-section" id="cat-3" data-cat-section="3">
+        <div class="cat-header">
+          <h2>3. 個人史・回想・師匠や仲間との記憶 <span class="cat-count" data-cat-count="3">27 件</span></h2>
+          <p class="cat-desc">「ダイバーとしての個人史」シリーズ、白浜・串本・山・水泳・SDML の思い出、師匠や家族・仲間に関すること。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="5" data-date="2026-01-04" data-month="2026-01" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-01-04 #103 dive #103 ダイバーとしての個人史 #0 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-01-04">2026-01-04 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/04.html#2026010401">dive #103 ダイバーとしての個人史 #0</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="6" data-date="2026-01-04" data-month="2026-01" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-01-04 #104 dive #104 ダイバーとしての個人史 #1 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-01-04">2026-01-04 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/04.html#2026010402">dive #104 ダイバーとしての個人史 #1</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="10" data-date="2026-01-10" data-month="2026-01" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-01-10 #107 dive #107 ダイバーとしての個人史 #2 バディについて (1) 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-01-10">2026-01-10 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/10.html#2026011001">dive #107 ダイバーとしての個人史 #2 バディについて (1)</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="11" data-date="2026-01-11" data-month="2026-01" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-01-11 #108 dive #108 ダイバーとしての個人史 #2 バディについて (2) 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-01-11">2026-01-11 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/11.html#2026011101">dive #108 ダイバーとしての個人史 #2 バディについて (2)</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="12" data-date="2026-01-12" data-month="2026-01" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-01-12 #109 dive #109 ダイバーとしての個人史 #2 バディについて (3) 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-01-12">2026-01-12 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/12.html#2026011201">dive #109 ダイバーとしての個人史 #2 バディについて (3)</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="13" data-date="2026-01-13" data-month="2026-01" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-01-13 #110 dive #110 ダイバーとしての個人史 #2 バディについて (4) 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-01-13">2026-01-13 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/13.html#2026011301">dive #110 ダイバーとしての個人史 #2 バディについて (4)</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="14" data-date="2026-01-14" data-month="2026-01" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-01-14 #111 dive #111 パワーインフレーターのプラグとカプラーと師匠の説教 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-01-14">2026-01-14 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/14.html#2026011401">dive #111 パワーインフレーターのプラグとカプラーと師匠の説教</a></div>
+          </li>
+          <li class="entry-item" data-id="16" data-date="2026-01-18" data-month="2026-01" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-01-18 #113 dive #113 1990 年 3 月 21 日 和歌山県白浜町円月島の意味 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-01-18">2026-01-18 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/18.html#2026011801">dive #113 1990 年 3 月 21 日 和歌山県白浜町円月島の意味</a></div>
+          </li>
+          <li class="entry-item" data-id="21" data-date="2026-01-23" data-month="2026-01" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-01-23 #118 dive #118 ダイバーとしての個人史 #2 バディについて (5) 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-01-23">2026-01-23 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/23.html#2026012301">dive #118 ダイバーとしての個人史 #2 バディについて (5)</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="25" data-date="2026-01-27" data-month="2026-01" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-01-27 #121 dive #121 ダイバーとしての個人史 #2 バディについて (6) 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-01-27">2026-01-27 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/27.html#2026012701">dive #121 ダイバーとしての個人史 #2 バディについて (6)</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="30" data-date="2026-01-30" data-month="2026-01" data-cat="3" data-series="" data-dive="1" data-verify="仮" data-search="2026-01-30 #123 dive #123 二人のこと 個人史・回想・師匠や仲間との記憶  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-01-30">2026-01-30 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/30.html#2026013001">dive #123 二人のこと</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="41" data-date="2026-02-11" data-month="2026-02" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-02-11 #132 dive #132 ぼくの 2004 年 第 1 章の終わりと 2025 年 第 2 章の始まりの物語 個人史・回想・師匠や仲間との記憶  dive番号重複(#132)" title="Dive番号重複(#132)">
+            <time class="entry-date" datetime="2026-02-11">2026-02-11 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/11.html#2026021101">Dive #132 ぼくの 2004 年 第 1 章の終わりと 2025 年 第 2 章の始まりの物語</a></div>
+          </li>
+          <li class="entry-item" data-id="85" data-date="2026-06-24" data-month="2026-06" data-cat="3" data-series="我妻さん記事への所感" data-dive="1" data-verify="確定" data-search="2026-06-24 #171 dive #171 今日 24 日の浜松の我妻さんのブログを読んでぼくのダイバーとしての人生を振り返ってみる 個人史・回想・師匠や仲間との記憶 我妻さん記事への所感 元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-24">2026-06-24 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/24.html#2026062401">Dive #171 今日 24 日の浜松の我妻さんのブログを読んでぼくのダイバーとしての人生を振り返ってみる</a> <span class="badge badge-series">我妻さん記事への所感</span></div>
+          </li>
+          <li class="entry-item" data-id="88" data-date="2026-07-02" data-month="2026-07" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-02 #174 dive #174 1999 年 3 月 21 日の白浜円月島で高橋 cmas コースディレクターがなんでぼくにあのレスキュートレーニングをするに至ったのか想像してみた 個人史・回想・師匠や仲間との記憶  年号要確認(白浜円月島: #113は1990年、#174は1999年)" title="年号要確認(白浜円月島: #113は1990年、#174は1999年)">
+            <time class="entry-date" datetime="2026-07-02">2026-07-02 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/02.html#2026070201">Dive #174 1999 年 3 月 21 日の白浜円月島で高橋 CMAS コースディレクターがなんでぼくにあのレスキュートレーニングをするに至ったのか想像してみた</a></div>
+          </li>
+          <li class="entry-item" data-id="89" data-date="2026-07-05" data-month="2026-07" data-cat="3" data-series="" data-dive="0" data-verify="確定" data-search="2026-07-05  19歳の夏、下山の夏 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-07-05">2026-07-05 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/05.html#2026070501">19歳の夏、下山の夏</a></div>
+          </li>
+          <li class="entry-item" data-id="92" data-date="2026-07-11" data-month="2026-07" data-cat="3" data-series="" data-dive="0" data-verify="確定" data-search="2026-07-11  ぼくが初めて泳げた日 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-07-11">2026-07-11 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/11.html#2026071101">ぼくが初めて泳げた日</a></div>
+          </li>
+          <li class="entry-item" data-id="95" data-date="2026-07-14" data-month="2026-07" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-14 #177 dive #177 師匠が串本で取り組んできたこと 個人史・回想・師匠や仲間との記憶  元html曜日表記(月)≠実曜日(火)" title="元HTML曜日表記(月)≠実曜日(火)">
+            <time class="entry-date" datetime="2026-07-14">2026-07-14 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/14.html#2026071401">Dive #177 師匠が串本で取り組んできたこと</a></div>
+          </li>
+          <li class="entry-item" data-id="101" data-date="2026-07-26" data-month="2026-07" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-26 #183 dive #183 尊敬する 4 人のインストラクター 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-07-26">2026-07-26 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/26.html#2026072601">Dive #183 尊敬する 4 人のインストラクター</a></div>
+          </li>
+          <li class="entry-item" data-id="105" data-date="2026-07-30" data-month="2026-07" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-30 #187 dive #187 ぼくがインストラクターや開業を目指す方向にベクトルが向かったきっかけ そして願い 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-07-30">2026-07-30 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/30.html#2026073001">Dive #187 ぼくがインストラクターや開業を目指す方向にベクトルが向かったきっかけ そして願い</a></div>
+          </li>
+          <li class="entry-item" data-id="113" data-date="2026-08-11" data-month="2026-08" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-08-11 #194 dive #194 ダイバーとしての個人史 #3 昔よく見られたショップ文化 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-08-11">2026-08-11 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/11.html#2026081101">Dive #194 ダイバーとしての個人史 #3 昔よく見られたショップ文化</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="117" data-date="2026-08-14" data-month="2026-08" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-08-14 #198 dive #198 ダイブマスターコースのことで嫌なことを思い出した 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-08-14">2026-08-14 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/14.html#2026081401">Dive #198 ダイブマスターコースのことで嫌なことを思い出した</a></div>
+          </li>
+          <li class="entry-item" data-id="118" data-date="2026-08-15" data-month="2026-08" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-08-15 #199 dive #199 ダイバーとしての個人史 #4 sdml (scuba diving mailing list) の頃 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 ">
+            <time class="entry-date" datetime="2026-08-15">2026-08-15 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/15.html#2026081501">Dive #199 ダイバーとしての個人史 #4 SDML (Scuba Diving Mailing List) の頃</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="138" data-date="2026-09-18" data-month="2026-09" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-09-18 #218 dive #218 ダイバーとしての個人史 #5 最初の naui itc へのチャレンジと坂口くん 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 「個人史 #5」重複" title="「個人史 #5」重複">
+            <time class="entry-date" datetime="2026-09-18">2026-09-18 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/18.html#2026091801">Dive #218 ダイバーとしての個人史 #5 最初の NAUI ITC へのチャレンジと坂口くん</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="141" data-date="2026-09-24" data-month="2026-09" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-24 #221 dive #221 その後のみんなのことと、なんだかんだで全力で駆け抜けてきたなと思ったのと 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-09-24">2026-09-24 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/24.html#2026092401">Dive #221 その後のみんなのことと、なんだかんだで全力で駆け抜けてきたなと思ったのと</a></div>
+          </li>
+          <li class="entry-item" data-id="148" data-date="2026-10-14" data-month="2026-10" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-10-14 #227 dive #227 長女 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-10-14">2026-10-14 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/14.html#2026101401">Dive #227 長女</a></div>
+          </li>
+          <li class="entry-item" data-id="175" data-date="2026-11-21" data-month="2026-11" data-cat="3" data-series="ダイバーとしての個人史" data-dive="1" data-verify="確定" data-search="2026-11-21 #252 dive #252 ダイバーとしての個人史 #5 待つこと・見守ること・我慢することを指導された日 個人史・回想・師匠や仲間との記憶 ダイバーとしての個人史 「個人史 #5」重複" title="「個人史 #5」重複">
+            <time class="entry-date" datetime="2026-11-21">2026-11-21 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/21.html#2026112101">Dive #252 ダイバーとしての個人史 #5 待つこと・見守ること・我慢することを指導された日</a> <span class="badge badge-series">ダイバーとしての個人史</span></div>
+          </li>
+          <li class="entry-item" data-id="176" data-date="2026-11-21" data-month="2026-11" data-cat="3" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-21 #253 dive #253 ぼくにとって認定の意味の変遷 個人史・回想・師匠や仲間との記憶  ">
+            <time class="entry-date" datetime="2026-11-21">2026-11-21 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/21.html#2026112102">Dive #253 ぼくにとって認定の意味の変遷</a></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cat-section" id="cat-4" data-cat-section="4">
+        <div class="cat-header">
+          <h2>4. バディダイブ・講習・スキル・潜り方 <span class="cat-count" data-cat-count="4">9 件</span></h2>
+          <p class="cat-desc">実践手順、講習内容の振り返り、ダイビングスタイル、交流ネタ提供など。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="137" data-date="2026-09-17" data-month="2026-09" data-cat="4" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-17 #217 dive #217 バディダイブの潜水中のプロセス バディダイブ・講習・スキル・潜り方  ">
+            <time class="entry-date" datetime="2026-09-17">2026-09-17 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/17.html#2026091701">Dive #217 バディダイブの潜水中のプロセス</a></div>
+          </li>
+          <li class="entry-item" data-id="144" data-date="2026-09-29" data-month="2026-09" data-cat="4" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-29 #224 dive #224 バディダイブを始めるときに バディダイブ・講習・スキル・潜り方  dive番号重複(#224)" title="Dive番号重複(#224)">
+            <time class="entry-date" datetime="2026-09-29">2026-09-29 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/29.html#2026092901">Dive #224 バディダイブを始めるときに</a></div>
+          </li>
+          <li class="entry-item" data-id="145" data-date="2026-10-06" data-month="2026-10" data-cat="4" data-series="" data-dive="1" data-verify="確定" data-search="2026-10-06 #224 dive #224 open water i  を取った後にツアーで教えてもらっていたことの一例 バディダイブ・講習・スキル・潜り方  dive番号重複(#224) / open water i の後に連続スペース" title="Dive番号重複(#224) / Open Water I の後に連続スペース">
+            <time class="entry-date" datetime="2026-10-06">2026-10-06 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/06.html#2026100601">Dive #224 Open Water I  を取った後にツアーで教えてもらっていたことの一例</a></div>
+          </li>
+          <li class="entry-item" data-id="153" data-date="2026-10-22" data-month="2026-10" data-cat="4" data-series="" data-dive="1" data-verify="確定" data-search="2026-10-22 #232 dive #232 超個人的なぼくの好きなダイビングスタイルの話 バディダイブ・講習・スキル・潜り方  ">
+            <time class="entry-date" datetime="2026-10-22">2026-10-22 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/22.html#2026102201">Dive #232 超個人的なぼくの好きなダイビングスタイルの話</a></div>
+          </li>
+          <li class="entry-item" data-id="157" data-date="2026-10-27" data-month="2026-10" data-cat="4" data-series="" data-dive="1" data-verify="確定" data-search="2026-10-27 #236 dive #236 open water の講習がよくできてるなと改めて思った話 バディダイブ・講習・スキル・潜り方  ">
+            <time class="entry-date" datetime="2026-10-27">2026-10-27 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/27.html#2026102701">Dive #236 Open Water の講習がよくできてるなと改めて思った話</a></div>
+          </li>
+          <li class="entry-item" data-id="168" data-date="2026-11-08" data-month="2026-11" data-cat="4" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-08 #246 dive #246 テックダイバーさんがネタを募集していたので提供してみた バディダイブ・講習・スキル・潜り方  ">
+            <time class="entry-date" datetime="2026-11-08">2026-11-08 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/08.html#2026110801">Dive #246 テックダイバーさんがネタを募集していたので提供してみた</a></div>
+          </li>
+          <li class="entry-item" data-id="169" data-date="2026-11-11" data-month="2026-11" data-cat="4" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-11 #247 dive #247 バディダイブに始まるジャーナリングぽいあれこれ バディダイブ・講習・スキル・潜り方  ">
+            <time class="entry-date" datetime="2026-11-11">2026-11-11 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/11.html#2026111101">Dive #247 バディダイブに始まるジャーナリングぽいあれこれ</a></div>
+          </li>
+          <li class="entry-item" data-id="171" data-date="2026-11-15" data-month="2026-11" data-cat="4" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-15 #248 dive #248 バディダイブの布教 バディダイブ・講習・スキル・潜り方  ">
+            <time class="entry-date" datetime="2026-11-15">2026-11-15 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/15.html#2026111501">Dive #248 バディダイブの布教</a></div>
+          </li>
+          <li class="entry-item" data-id="172" data-date="2026-11-16" data-month="2026-11" data-cat="4" data-series="" data-dive="1" data-verify="確定" data-search="2026-11-16 #249 dive #249 「自分ダイビング上手くなってきたな」って思ったのは講習込みで何本目くらいからですか？ バディダイブ・講習・スキル・潜り方  ">
+            <time class="entry-date" datetime="2026-11-16">2026-11-16 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/16.html#2026111601">Dive #249 「自分ダイビング上手くなってきたな」って思ったのは講習込みで何本目くらいからですか？</a></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cat-section" id="cat-5" data-cat-section="5">
+        <div class="cat-header">
+          <h2>5. 串本日記・現地活動・再トレーニング・アダプティブ・イベント <span class="cat-count" data-cat-count="5">22 件</span></h2>
+          <p class="cat-desc">「串本日記 202602」、須磨での再トレーニング準備・実施・自己カルテ整理、イベント参加など。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="45" data-date="2026-02-23" data-month="2026-02" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-02-23 #133 dive #133 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-02-23">2026-02-23 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/23.html#2026022301">Dive #133 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="46" data-date="2026-02-24" data-month="2026-02" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-02-24 #134 dive #134 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-02-24">2026-02-24 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/24.html#2026022401">Dive #134 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="47" data-date="2026-02-27" data-month="2026-02" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-02-27 #135 dive #135 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-02-27">2026-02-27 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/27.html#2026022701">Dive #135 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="48" data-date="2026-02-28" data-month="2026-02" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-02-28 #136 dive #136 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-02-28">2026-02-28 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/28.html#2026022801">Dive #136 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="49" data-date="2026-03-01" data-month="2026-03" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-03-01 #137 dive #137 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-03-01">2026-03-01 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/01.html#2026030101">Dive #137 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="50" data-date="2026-03-03" data-month="2026-03" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-03-03 #138 dive #138 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-03-03">2026-03-03 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/03.html#2026030301">Dive #138 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="51" data-date="2026-03-05" data-month="2026-03" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-03-05 #139 dive #139 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-03-05">2026-03-05 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/05.html#2026030501">Dive #139 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="52" data-date="2026-03-07" data-month="2026-03" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-03-07 #140 dive #140 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-03-07">2026-03-07 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/07.html#2026030701">Dive #140 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="53" data-date="2026-03-09" data-month="2026-03" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-03-09 #141 dive #141 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-03-09">2026-03-09 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/09.html#2026030901">Dive #141 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="54" data-date="2026-03-11" data-month="2026-03" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-03-11 #142 dive #142 串本日記 202602 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 ">
+            <time class="entry-date" datetime="2026-03-11">2026-03-11 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/11.html#2026031101">Dive #142 串本日記 202602</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="55" data-date="2026-03-12" data-month="2026-03" data-cat="5" data-series="串本日記 202602" data-dive="1" data-verify="確定" data-search="2026-03-12 #153 dive #153 串本日記 202602 実質的な最終日 串本日記・現地活動・再トレーニング・アダプティブ・イベント 串本日記 202602 dive番号重複(#153) / #142と#144の間で#153(#143欠番候補)" title="Dive番号重複(#153) / #142と#144の間で#153(#143欠番候補)">
+            <time class="entry-date" datetime="2026-03-12">2026-03-12 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/12.html#2026031201">Dive #153 串本日記 202602 実質的な最終日</a> <span class="badge badge-series">串本日記 202602</span></div>
+          </li>
+          <li class="entry-item" data-id="75" data-date="2026-05-30" data-month="2026-05" data-cat="5" data-series="" data-dive="1" data-verify="確定" data-search="2026-05-30 #161 dive #161 ブルーオーシャンフェス 2026 に行ってきた 串本日記・現地活動・再トレーニング・アダプティブ・イベント  ">
+            <time class="entry-date" datetime="2026-05-30">2026-05-30 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/30.html#2026053001">Dive #161 ブルーオーシャンフェス 2026 に行ってきた</a></div>
+          </li>
+          <li class="entry-item" data-id="120" data-date="2026-08-16" data-month="2026-08" data-cat="5" data-series="" data-dive="1" data-verify="確定" data-search="2026-08-16 #200 dive #200 ダイビングの中止と宙ぶらりんな気持ち 串本日記・現地活動・再トレーニング・アダプティブ・イベント  ">
+            <time class="entry-date" datetime="2026-08-16">2026-08-16 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/16.html#2026081602">Dive #200 ダイビングの中止と宙ぶらりんな気持ち</a></div>
+          </li>
+          <li class="entry-item" data-id="133" data-date="2026-09-07" data-month="2026-09" data-cat="5" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-07 #213 dive #213 なぜ今回のリトレーニングに師匠を選ばなかったのか。 串本日記・現地活動・再トレーニング・アダプティブ・イベント  ">
+            <time class="entry-date" datetime="2026-09-07">2026-09-07 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/07.html#2026090702">Dive #213 なぜ今回のリトレーニングに師匠を選ばなかったのか。</a></div>
+          </li>
+          <li class="entry-item" data-id="143" data-date="2026-09-28" data-month="2026-09" data-cat="5" data-series="" data-dive="1" data-verify="確定" data-search="2026-09-28 #223 dive #223 リトレーニングに向けて診断書を getした 串本日記・現地活動・再トレーニング・アダプティブ・イベント  ">
+            <time class="entry-date" datetime="2026-09-28">2026-09-28 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/28.html#2026092801">Dive #223 リトレーニングに向けて診断書を Getした</a></div>
+          </li>
+          <li class="entry-item" data-id="146" data-date="2026-10-08" data-month="2026-10" data-cat="5" data-series="" data-dive="1" data-verify="確認済" data-search="2026-10-08 #225 dive #225 屈辱の日 串本日記・現地活動・再トレーニング・アダプティブ・イベント  url確認済(#再トレーニング #須磨2026 #臥薪嘗胆 #再起の誓い)" title="URL確認済(#再トレーニング #須磨2026 #臥薪嘗胆 #再起の誓い)">
+            <time class="entry-date" datetime="2026-10-08">2026-10-08 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/08.html#2026100801">Dive #225 屈辱の日</a> <span class="badge badge-verified" title="本文とカテゴリタグを確認済み">確認済</span></div>
+          </li>
+          <li class="entry-item" data-id="147" data-date="2026-10-08" data-month="2026-10" data-cat="5" data-series="" data-dive="1" data-verify="確認済" data-search="2026-10-08 #226 dive #226 ウォリアーモード発動 串本日記・現地活動・再トレーニング・アダプティブ・イベント  url確認済(#再トレーニング #須磨2026 #臥薪嘗胆 #再起の誓い／参照ログ#246)" title="URL確認済(#再トレーニング #須磨2026 #臥薪嘗胆 #再起の誓い／参照ログ#246)">
+            <time class="entry-date" datetime="2026-10-08">2026-10-08 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/08.html#2026100802">Dive #226 ウォリアーモード発動</a> <span class="badge badge-verified" title="本文とカテゴリタグを確認済み">確認済</span></div>
+          </li>
+          <li class="entry-item" data-id="150" data-date="2026-10-18" data-month="2026-10" data-cat="5" data-series="" data-dive="1" data-verify="確定" data-search="2026-10-18 #229 dive #229 msd 初日と須磨 2026、そして open water コース 串本日記・現地活動・再トレーニング・アダプティブ・イベント  ">
+            <time class="entry-date" datetime="2026-10-18">2026-10-18 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/18.html#2026101801">Dive #229 MSD 初日と須磨 2026、そして Open Water コース</a></div>
+          </li>
+          <li class="entry-item" data-id="151" data-date="2026-10-19" data-month="2026-10" data-cat="5" data-series="" data-dive="1" data-verify="確認済" data-search="2026-10-19 #230 dive #230 ただやる 串本日記・現地活動・再トレーニング・アダプティブ・イベント  url確認済(#障がいとダイビング #障がい者ダイビング #ダイバー復帰計画)" title="URL確認済(#障がいとダイビング #障がい者ダイビング #ダイバー復帰計画)">
+            <time class="entry-date" datetime="2026-10-19">2026-10-19 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/19.html#2026101901">Dive #230 ただやる</a> <span class="badge badge-verified" title="本文とカテゴリタグを確認済み">確認済</span></div>
+          </li>
+          <li class="entry-item" data-id="156" data-date="2026-10-26" data-month="2026-10" data-cat="5" data-series="" data-dive="1" data-verify="確認済" data-search="2026-10-26 #235 dive #235 でも遠くない未来にやってくるであろうこと 串本日記・現地活動・再トレーニング・アダプティブ・イベント  url確認済(#アダプティブ・スクーバ・ダイビング #再トレーニング #再起に向けて)" title="URL確認済(#アダプティブ・スクーバ・ダイビング #再トレーニング #再起に向けて)">
+            <time class="entry-date" datetime="2026-10-26">2026-10-26 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/26.html#2026102602">Dive #235 でも遠くない未来にやってくるであろうこと</a> <span class="badge badge-verified" title="本文とカテゴリタグを確認済み">確認済</span></div>
+          </li>
+          <li class="entry-item" data-id="159" data-date="2026-10-28" data-month="2026-10" data-cat="5" data-series="" data-dive="1" data-verify="確認済" data-search="2026-10-28 #238 dive #238 8 日の整理ができた 串本日記・現地活動・再トレーニング・アダプティブ・イベント  url確認済(#アダプティブダイビング #須磨202610／検証カルテ・ログブック整理)" title="URL確認済(#アダプティブダイビング #須磨202610／検証カルテ・ログブック整理)">
+            <time class="entry-date" datetime="2026-10-28">2026-10-28 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/28.html#2026102802">Dive #238 8 日の整理ができた</a> <span class="badge badge-verified" title="本文とカテゴリタグを確認済み">確認済</span></div>
+          </li>
+          <li class="entry-item" data-id="160" data-date="2026-10-30" data-month="2026-10" data-cat="5" data-series="" data-dive="1" data-verify="確認済" data-search="2026-10-30 #239 dive #239 遠からずやってくるかもしれない未来 串本日記・現地活動・再トレーニング・アダプティブ・イベント  url確認済(#アダプティブスクーバダイビング #レスキュートレーニング／ai生成画像)" title="URL確認済(#アダプティブスクーバダイビング #レスキュートレーニング／AI生成画像)">
+            <time class="entry-date" datetime="2026-10-30">2026-10-30 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/30.html#2026103001">Dive #239 遠からずやってくるかもしれない未来</a> <span class="badge badge-verified" title="本文とカテゴリタグを確認済み">確認済</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cat-section" id="cat-6" data-cat-section="6">
+        <div class="cat-header">
+          <h2>6. 絵日記シリーズ <span class="cat-count" data-cat-count="6">10 件</span></h2>
+          <p class="cat-desc">タイトルに「絵日記」と冠されたエントリー一式（個人史・再トレーニング・器材と横断する形式）。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="66" data-date="2026-05-03" data-month="2026-05" data-cat="6" data-series="絵日記" data-dive="0" data-verify="確定" data-search="2026-05-03  今日と39年前の ow 講習中の絵日記 絵日記シリーズ 絵日記 ">
+            <time class="entry-date" datetime="2026-05-03">2026-05-03 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/03.html#2026050301">今日と39年前の OW 講習中の絵日記</a> <span class="badge badge-series">絵日記</span></div>
+          </li>
+          <li class="entry-item" data-id="69" data-date="2026-05-11" data-month="2026-05" data-cat="6" data-series="絵日記" data-dive="1" data-verify="確定" data-search="2026-05-11 #155 dive #155 絵日記 1994/06/02(thu) みなべショウガセ -40m パニックダイバーへの介入 絵日記シリーズ 絵日記 ">
+            <time class="entry-date" datetime="2026-05-11">2026-05-11 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/11.html#2026051101">Dive #155 絵日記 1994/06/02(Thu) みなべショウガセ -40m パニックダイバーへの介入</a> <span class="badge badge-series">絵日記</span></div>
+          </li>
+          <li class="entry-item" data-id="131" data-date="2026-09-06" data-month="2026-09" data-cat="6" data-series="絵日記" data-dive="1" data-verify="確定" data-search="2026-09-06 #211 dive #211 絵日記 2026/09/06 (san) まだ諦めてない 絵日記シリーズ 絵日記 タイトル内(san)表記" title="タイトル内(San)表記">
+            <time class="entry-date" datetime="2026-09-06">2026-09-06 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/06.html#2026090601">Dive #211 絵日記 2026/09/06 (San) まだ諦めてない</a> <span class="badge badge-series">絵日記</span></div>
+          </li>
+          <li class="entry-item" data-id="132" data-date="2026-09-07" data-month="2026-09" data-cat="6" data-series="絵日記" data-dive="1" data-verify="確定" data-search="2026-09-07 #212 dive #212 絵日記 2026/09/07 (mon) 協調運動障害とスクーバダイビング 〜ビーチダイブ実施の可能性と実現に向けて〜 絵日記シリーズ 絵日記 ">
+            <time class="entry-date" datetime="2026-09-07">2026-09-07 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202609/07.html#2026090701">Dive #212 絵日記 2026/09/07 (Mon) 協調運動障害とスクーバダイビング 〜ビーチダイブ実施の可能性と実現に向けて〜</a> <span class="badge badge-series">絵日記</span></div>
+          </li>
+          <li class="entry-item" data-id="154" data-date="2026-10-24" data-month="2026-10" data-cat="6" data-series="絵日記" data-dive="1" data-verify="確定" data-search="2026-10-24 #233 dive #233 絵日記 gull super mew サンシャインオレンジが届いた 絵日記シリーズ 絵日記 ">
+            <time class="entry-date" datetime="2026-10-24">2026-10-24 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/24.html#2026102401">Dive #233 絵日記 GULL Super Mew サンシャインオレンジが届いた</a> <span class="badge badge-series">絵日記</span></div>
+          </li>
+          <li class="entry-item" data-id="155" data-date="2026-10-26" data-month="2026-10" data-cat="6" data-series="絵日記" data-dive="1" data-verify="確認済" data-search="2026-10-26 #234 dive #234 絵日記 明日のために 絵日記シリーズ 絵日記 url確認済(#アダプティブ・スクーバ・ダイビング #再トレーニング／自己カルテ作成)" title="URL確認済(#アダプティブ・スクーバ・ダイビング #再トレーニング／自己カルテ作成)">
+            <time class="entry-date" datetime="2026-10-26">2026-10-26 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/26.html#2026102601">Dive #234 絵日記 明日のために</a> <span class="badge badge-series">絵日記</span> <span class="badge badge-verified" title="本文とカテゴリタグを確認済み">確認済</span></div>
+          </li>
+          <li class="entry-item" data-id="158" data-date="2026-10-28" data-month="2026-10" data-cat="6" data-series="絵日記" data-dive="1" data-verify="確認済" data-search="2026-10-28 #237 dive #237 絵日記 だめかも知れないけれど 絵日記シリーズ 絵日記 url確認済(#アダプティブダイビング #障害者ダイビング #須磨202610 #シニアダイビング #再トレーニング)" title="URL確認済(#アダプティブダイビング #障害者ダイビング #須磨202610 #シニアダイビング #再トレーニング)">
+            <time class="entry-date" datetime="2026-10-28">2026-10-28 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/28.html#2026102801">Dive #237 絵日記 だめかも知れないけれど</a> <span class="badge badge-series">絵日記</span> <span class="badge badge-verified" title="本文とカテゴリタグを確認済み">確認済</span></div>
+          </li>
+          <li class="entry-item" data-id="161" data-date="2026-10-31" data-month="2026-10" data-cat="6" data-series="絵日記" data-dive="1" data-verify="確定" data-search="2026-10-31 #240 dive #240 絵日記 やってくれるって！！ 絵日記シリーズ 絵日記 ">
+            <time class="entry-date" datetime="2026-10-31">2026-10-31 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/31.html#2026103101">Dive #240 絵日記 やってくれるって！！</a> <span class="badge badge-series">絵日記</span></div>
+          </li>
+          <li class="entry-item" data-id="189" data-date="2026-12-05" data-month="2026-12" data-cat="6" data-series="絵日記" data-dive="1" data-verify="確定" data-search="2026-12-05 #265 dive #265 絵日記 2026/10/08 (thu) まるでモルディブみたい 絵日記シリーズ 絵日記 ">
+            <time class="entry-date" datetime="2026-12-05">2026-12-05 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/05.html#2026120501">Dive #265 絵日記 2026/10/08 (Thu) まるでモルディブみたい</a> <span class="badge badge-series">絵日記</span></div>
+          </li>
+          <li class="entry-item" data-id="194" data-date="2026-12-11" data-month="2026-12" data-cat="6" data-series="絵日記" data-dive="1" data-verify="確定" data-search="2026-12-11 #269 dive #269 絵日記 2026 年 12 月 11 日（金）潜る？どうする？ 絵日記シリーズ 絵日記 ">
+            <time class="entry-date" datetime="2026-12-11">2026-12-11 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/11.html#2026121101">Dive #269 絵日記 2026 年 12 月 11 日（金）潜る？どうする？</a> <span class="badge badge-series">絵日記</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cat-section" id="cat-7" data-cat-section="7">
+        <div class="cat-header">
+          <h2>7. 器材・電子デバイス・資料・自作サイト／ツール <span class="cat-count" data-cat-count="7">11 件</span></h2>
+          <p class="cat-desc">器材レビュー・パーツ、漂流対策電子デバイス（1〜4）、ダイブテーブル資料、自作サイトやカリキュレーター。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="8" data-date="2026-01-06" data-month="2026-01" data-cat="7" data-series="" data-dive="1" data-verify="仮" data-search="2026-01-06 #106 dive #106 金が無い時に買うしか選択肢ないもんを発表するな！！(血涙) 器材・電子デバイス・資料・自作サイト／ツール  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-01-06">2026-01-06 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/06.html#2026010601">dive #106 金が無い時に買うしか選択肢ないもんを発表するな！！(血涙)</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="20" data-date="2026-01-22" data-month="2026-01" data-cat="7" data-series="" data-dive="1" data-verify="確定" data-search="2026-01-22 #117 dive #117 1981 年版 naui ダイブテーブルが届いた 器材・電子デバイス・資料・自作サイト／ツール  2026-02-01 #124で訂正あり" title="2026-02-01 #124で訂正あり">
+            <time class="entry-date" datetime="2026-01-22">2026-01-22 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/22.html#2026012202">dive #117 1981 年版 naui ダイブテーブルが届いた</a></div>
+          </li>
+          <li class="entry-item" data-id="32" data-date="2026-02-01" data-month="2026-02" data-cat="7" data-series="" data-dive="1" data-verify="確定" data-search="2026-02-01 #124 dive #124 dive #117 の間違い 器材・電子デバイス・資料・自作サイト／ツール  タイトル内dive番号二重記載 / 2026-01-22 #117の訂正記事" title="タイトル内Dive番号二重記載 / 2026-01-22 #117の訂正記事">
+            <time class="entry-date" datetime="2026-02-01">2026-02-01 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/01.html#2026020101">Dive #124 Dive #117 の間違い</a></div>
+          </li>
+          <li class="entry-item" data-id="68" data-date="2026-05-05" data-month="2026-05" data-cat="7" data-series="" data-dive="1" data-verify="確定" data-search="2026-05-05 #154 dive #154 スノーケリングを安全に楽しむために、というサイトを作りました 器材・電子デバイス・資料・自作サイト／ツール  ">
+            <time class="entry-date" datetime="2026-05-05">2026-05-05 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/05.html#2026050501">Dive #154 スノーケリングを安全に楽しむために、というサイトを作りました</a></div>
+          </li>
+          <li class="entry-item" data-id="74" data-date="2026-05-24" data-month="2026-05" data-cat="7" data-series="" data-dive="1" data-verify="確定" data-search="2026-05-24 #160 dive #160 cressi gara turbo boost を買ってしまった 器材・電子デバイス・資料・自作サイト／ツール  ">
+            <time class="entry-date" datetime="2026-05-24">2026-05-24 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/24.html#2026052401">Dive #160 Cressi GARA TURBO BOOST を買ってしまった</a></div>
+          </li>
+          <li class="entry-item" data-id="77" data-date="2026-06-08" data-month="2026-06" data-cat="7" data-series="漂流対策電子デバイス" data-dive="1" data-verify="確定" data-search="2026-06-08 #163 dive #163 漂流対策電子デバイス (1) seaker-l3 まとめ 器材・電子デバイス・資料・自作サイト／ツール 漂流対策電子デバイス 元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-08">2026-06-08 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/08.html#2026060801">Dive #163 漂流対策電子デバイス (1) SEAKER-L3 まとめ</a> <span class="badge badge-series">漂流対策電子デバイス</span></div>
+          </li>
+          <li class="entry-item" data-id="82" data-date="2026-06-17" data-month="2026-06" data-cat="7" data-series="漂流対策電子デバイス" data-dive="1" data-verify="確定" data-search="2026-06-17 #168 dive #168 漂流対策電子デバイス (2) garmin inreach mini 2 まとめ 器材・電子デバイス・資料・自作サイト／ツール 漂流対策電子デバイス 元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-17">2026-06-17 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/17.html#2026061701">Dive #168 漂流対策電子デバイス (2) Garmin inReach Mini 2 まとめ</a> <span class="badge badge-series">漂流対策電子デバイス</span></div>
+          </li>
+          <li class="entry-item" data-id="84" data-date="2026-06-22" data-month="2026-06" data-cat="7" data-series="漂流対策電子デバイス" data-dive="1" data-verify="確定" data-search="2026-06-22 #170 dive #170 漂流対策電子デバイス (3) garmin descent s1 buoy まとめ 器材・電子デバイス・資料・自作サイト／ツール 漂流対策電子デバイス 元htmlのbaseパス(202601/)を202606/に補正" title="元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-22">2026-06-22 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/22.html#2026062201">Dive #170 漂流対策電子デバイス (3) Garmin Descent S1 Buoy まとめ</a> <span class="badge badge-series">漂流対策電子デバイス</span></div>
+          </li>
+          <li class="entry-item" data-id="106" data-date="2026-07-31" data-month="2026-07" data-cat="7" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-31 #188 dive #188 ダイビング・カリキュレーターの紹介再び 器材・電子デバイス・資料・自作サイト／ツール  ">
+            <time class="entry-date" datetime="2026-07-31">2026-07-31 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/31.html#2026073101">Dive #188 ダイビング・カリキュレーターの紹介再び</a></div>
+          </li>
+          <li class="entry-item" data-id="149" data-date="2026-10-16" data-month="2026-10" data-cat="7" data-series="" data-dive="1" data-verify="確定" data-search="2026-10-16 #228 dive #228 scuba pro のプルノブが 1 つ届く 器材・電子デバイス・資料・自作サイト／ツール  ">
+            <time class="entry-date" datetime="2026-10-16">2026-10-16 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/16.html#2026101601">Dive #228 Scuba Pro のプルノブが 1 つ届く</a></div>
+          </li>
+          <li class="entry-item" data-id="195" data-date="2026-12-12" data-month="2026-12" data-cat="7" data-series="漂流対策電子デバイス" data-dive="1" data-verify="確定" data-search="2026-12-12 #270 dive #270 漂流対策電子デバス (4) acr plbレスキューリンク400 まとめ 器材・電子デバイス・資料・自作サイト／ツール 漂流対策電子デバイス 「漂流対策電子デバス」表記" title="「漂流対策電子デバス」表記">
+            <time class="entry-date" datetime="2026-12-12">2026-12-12 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/12.html#2026121201">Dive #270 漂流対策電子デバス (4) ACR PLBレスキューリンク400 まとめ</a> <span class="badge badge-series">漂流対策電子デバイス</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cat-section" id="cat-8" data-cat-section="8">
+        <div class="cat-header">
+          <h2>8. AI 創作・キャラクター・人物像の整理 <span class="cat-count" data-cat-count="8">8 件</span></h2>
+          <p class="cat-desc">葵ちゃんのキャラクター生成・位置づけ、LLM による画像・マンガ生成、人物像スナップショット。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="2" data-date="2026-01-02" data-month="2026-01" data-cat="8" data-series="人物像の整理" data-dive="0" data-verify="確定" data-search="2026-01-02  年明けなので人物像のスナップショット ai 創作・キャラクター・人物像の整理 人物像の整理 ">
+            <time class="entry-date" datetime="2026-01-02">2026-01-02 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/02.html#2026010201">年明けなので人物像のスナップショット</a> <span class="badge badge-series">人物像の整理</span></div>
+          </li>
+          <li class="entry-item" data-id="4" data-date="2026-01-03" data-month="2026-01" data-cat="8" data-series="" data-dive="1" data-verify="確定" data-search="2026-01-03 #102 dive #102 久しぶりのキャラクター生成 ai 創作・キャラクター・人物像の整理  ">
+            <time class="entry-date" datetime="2026-01-03">2026-01-03 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/03.html#2026010302">dive #102 久しぶりのキャラクター生成</a></div>
+          </li>
+          <li class="entry-item" data-id="35" data-date="2026-02-05" data-month="2026-02" data-cat="8" data-series="" data-dive="1" data-verify="仮" data-search="2026-02-05 #127 dive #127 とても可愛くできてしまったので ai 創作・キャラクター・人物像の整理  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-02-05">2026-02-05 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/05.html#2026020501">Dive #127 とても可愛くできてしまったので</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="37" data-date="2026-02-07" data-month="2026-02" data-cat="8" data-series="人物像の整理" data-dive="0" data-verify="確定" data-search="2026-02-07  2 月に入って 1 週間経ったのでまた人物像の整理 ai 創作・キャラクター・人物像の整理 人物像の整理 ">
+            <time class="entry-date" datetime="2026-02-07">2026-02-07 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/07.html#2026020701">2 月に入って 1 週間経ったのでまた人物像の整理</a> <span class="badge badge-series">人物像の整理</span></div>
+          </li>
+          <li class="entry-item" data-id="39" data-date="2026-02-09" data-month="2026-02" data-cat="8" data-series="住崎インシデント" data-dive="1" data-verify="確定" data-search="2026-02-09 #130 dive #130 住崎の件が一山越えたと思ったのでまた人物像をまとめてもらった ai 創作・キャラクター・人物像の整理 住崎インシデント ">
+            <time class="entry-date" datetime="2026-02-09">2026-02-09 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/09.html#2026020901">Dive #130 住崎の件が一山越えたと思ったのでまた人物像をまとめてもらった</a> <span class="badge badge-series">住崎インシデント</span></div>
+          </li>
+          <li class="entry-item" data-id="44" data-date="2026-02-16" data-month="2026-02" data-cat="8" data-series="住崎インシデント" data-dive="1" data-verify="確定" data-search="2026-02-16 #132 dive #132 ai 生成画像で眺めるぼくの住崎からの再浮上 ai 創作・キャラクター・人物像の整理 住崎インシデント dive番号重複(#132)" title="Dive番号重複(#132)">
+            <time class="entry-date" datetime="2026-02-16">2026-02-16 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/16.html#2026021601">Dive #132 AI 生成画像で眺めるぼくの住崎からの再浮上</a> <span class="badge badge-series">住崎インシデント</span></div>
+          </li>
+          <li class="entry-item" data-id="59" data-date="2026-03-29" data-month="2026-03" data-cat="8" data-series="" data-dive="1" data-verify="確定" data-search="2026-03-29 #147 dive #147 なぜ葵ちゃんはぼくなのか ai 創作・キャラクター・人物像の整理  ">
+            <time class="entry-date" datetime="2026-03-29">2026-03-29 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/29.html#2026032901">Dive #147 なぜ葵ちゃんはぼくなのか</a></div>
+          </li>
+          <li class="entry-item" data-id="170" data-date="2026-11-12" data-month="2026-11" data-cat="8" data-series="" data-dive="0" data-verify="確定" data-search="2026-11-12  大規模言語モデルによるマンガ生成のあれこれ ai 創作・キャラクター・人物像の整理  ">
+            <time class="entry-date" datetime="2026-11-12">2026-11-12 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/12.html#2026111201">大規模言語モデルによるマンガ生成のあれこれ</a></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cat-section" id="cat-9" data-cat-section="9">
+        <div class="cat-header">
+          <h2>9. 内省・節目の宣言・対人・心境メモ <span class="cat-count" data-cat-count="9">24 件</span></h2>
+          <p class="cat-desc">帰還宣言・引退・ただいま等の節目や、内省・人間関係の記録。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="23" data-date="2026-01-25" data-month="2026-01" data-cat="9" data-series="" data-dive="1" data-verify="確定" data-search="2026-01-25 #120 dive #120 帰還宣言！！ 内省・節目の宣言・対人・心境メモ  ">
+            <time class="entry-date" datetime="2026-01-25">2026-01-25 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/25.html#2026012501">dive #120 帰還宣言！！</a></div>
+          </li>
+          <li class="entry-item" data-id="27" data-date="2026-01-29" data-month="2026-01" data-cat="9" data-series="" data-dive="1" data-verify="確定" data-search="2026-01-29 #122 dive #122 臆病者の日記 内省・節目の宣言・対人・心境メモ  ">
+            <time class="entry-date" datetime="2026-01-29">2026-01-29 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/29.html#2026012901">dive #122 臆病者の日記</a></div>
+          </li>
+          <li class="entry-item" data-id="33" data-date="2026-02-03" data-month="2026-02" data-cat="9" data-series="" data-dive="1" data-verify="確定" data-search="2026-02-03 #125 dive #125 ぼくにとってのダイビングってなんだろう 内省・節目の宣言・対人・心境メモ  ">
+            <time class="entry-date" datetime="2026-02-03">2026-02-03 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/03.html#2026020301">Dive #125 ぼくにとってのダイビングってなんだろう</a></div>
+          </li>
+          <li class="entry-item" data-id="34" data-date="2026-02-04" data-month="2026-02" data-cat="9" data-series="" data-dive="1" data-verify="確定" data-search="2026-02-04 #126 dive #126 ぼくが受け入れられないもの 内省・節目の宣言・対人・心境メモ  ">
+            <time class="entry-date" datetime="2026-02-04">2026-02-04 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/04.html#2026020401">Dive #126 ぼくが受け入れられないもの</a></div>
+          </li>
+          <li class="entry-item" data-id="36" data-date="2026-02-06" data-month="2026-02" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-02-06 #128 dive #128 同じ轍を踏みそう 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-02-06">2026-02-06 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/06.html#2026020601">Dive #128 同じ轍を踏みそう</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="40" data-date="2026-02-10" data-month="2026-02" data-cat="9" data-series="" data-dive="1" data-verify="確定" data-search="2026-02-10 #131 dive #131 帰還宣言 内省・節目の宣言・対人・心境メモ  ">
+            <time class="entry-date" datetime="2026-02-10">2026-02-10 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/10.html#2026021001">Dive #131 帰還宣言</a></div>
+          </li>
+          <li class="entry-item" data-id="57" data-date="2026-03-20" data-month="2026-03" data-cat="9" data-series="" data-dive="1" data-verify="確定" data-search="2026-03-20 #145 dive #145 引退 内省・節目の宣言・対人・心境メモ  ">
+            <time class="entry-date" datetime="2026-03-20">2026-03-20 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202603/20.html#2026032001">Dive #145 引退</a></div>
+          </li>
+          <li class="entry-item" data-id="60" data-date="2026-04-03" data-month="2026-04" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-04-03 #148 dive #148 仕事が終わった……そんな気もしていました 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-04-03">2026-04-03 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202604/03.html#2026040301">Dive #148 仕事が終わった……そんな気もしていました</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="72" data-date="2026-05-15" data-month="2026-05" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-05-15 #158 dive #158 自信を無くして泣いている君へ 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-05-15">2026-05-15 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/15.html#2026051501">Dive #158 自信を無くして泣いている君へ</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="76" data-date="2026-06-05" data-month="2026-06" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-06-05 #162 dive #162 捨てなくてよかった 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類 / 元htmlのbaseパス(202601/)を202606/に補正" title="本文未確認(検索未登録)のため仮分類 / 元HTMLのbaseパス(202601/)を202606/に補正">
+            <time class="entry-date" datetime="2026-06-05">2026-06-05 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202606/05.html#2026060501">Dive #162 捨てなくてよかった</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="90" data-date="2026-07-09" data-month="2026-07" data-cat="9" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-09 #xxx dive #xxx 公開しなかった日記 〜ぼくの命の軽さ〜 内省・節目の宣言・対人・心境メモ  番号#xxx" title="番号#xxx">
+            <time class="entry-date" datetime="2026-07-09">2026-07-09 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/09.html#2026070901">Dive #xxx 公開しなかった日記 〜ぼくの命の軽さ〜</a></div>
+          </li>
+          <li class="entry-item" data-id="102" data-date="2026-07-26" data-month="2026-07" data-cat="9" data-series="" data-dive="1" data-verify="確定" data-search="2026-07-26 #184 dive #184 ゲストの命を背負うこと そしてぼく自身の崩壊 内省・節目の宣言・対人・心境メモ  ">
+            <time class="entry-date" datetime="2026-07-26">2026-07-26 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/26.html#2026072602">Dive #184 ゲストの命を背負うこと そしてぼく自身の崩壊</a></div>
+          </li>
+          <li class="entry-item" data-id="107" data-date="2026-08-02" data-month="2026-08" data-cat="9" data-series="" data-dive="0" data-verify="確定" data-search="2026-08-02  ぼくの思考とテキストは常に未完成 内省・節目の宣言・対人・心境メモ  ">
+            <time class="entry-date" datetime="2026-08-02">2026-08-02 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/02.html#2026080201">ぼくの思考とテキストは常に未完成</a></div>
+          </li>
+          <li class="entry-item" data-id="123" data-date="2026-08-19" data-month="2026-08" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-08-19 #203 dive #203 diving alba 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-08-19">2026-08-19 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/19.html#2026081901">Dive #203 Diving ALBA</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="125" data-date="2026-08-22" data-month="2026-08" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-08-22 #205 dive #205 あれ？もしかして？いや、まさかね？ 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-08-22">2026-08-22 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/22.html#2026082201">Dive #205 あれ？もしかして？いや、まさかね？</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="152" data-date="2026-10-21" data-month="2026-10" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-10-21 #231 dive #231 no border, one mind 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-10-21">2026-10-21 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202610/21.html#2026102101">Dive #231 NO BORDER, ONE MIND</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="164" data-date="2026-11-04" data-month="2026-11" data-cat="9" data-series="" data-dive="0" data-verify="仮" data-search="2026-11-04  あるものを好きになるということ 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-11-04">2026-11-04 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/04.html#2026110401">あるものを好きになるということ</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="178" data-date="2026-11-23" data-month="2026-11" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-11-23 #255 dive #255 昨今忘れ去られていること 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-11-23">2026-11-23 (月)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/23.html#2026112301">Dive #255 昨今忘れ去られていること</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="179" data-date="2026-11-24" data-month="2026-11" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-11-24 #256 dive #256 ある日外洋ポイントで 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-11-24">2026-11-24 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/24.html#2026112401">Dive #256 ある日外洋ポイントで</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="182" data-date="2026-11-24" data-month="2026-11" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-11-24 #259 dive #259 凹むことを知ってる人は 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類 / 元htmlクラスlast_close_item(同日最終#260前)" title="本文未確認(検索未登録)のため仮分類 / 元HTMLクラスlast_close_item(同日最終#260前)">
+            <time class="entry-date" datetime="2026-11-24">2026-11-24 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/24.html#2026112404">Dive #259 凹むことを知ってる人は</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="186" data-date="2026-11-28" data-month="2026-11" data-cat="9" data-series="" data-dive="1" data-verify="仮" data-search="2026-11-28 #262 dive #262 喧嘩 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-11-28">2026-11-28 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202611/28.html#2026112801">Dive #262 喧嘩</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="188" data-date="2026-12-02" data-month="2026-12" data-cat="9" data-series="" data-dive="1" data-verify="確定" data-search="2026-12-02 #264 dive #264 ただいま 内省・節目の宣言・対人・心境メモ  ">
+            <time class="entry-date" datetime="2026-12-02">2026-12-02 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/02.html#2026120201">Dive #264 ただいま</a></div>
+          </li>
+          <li class="entry-item" data-id="192" data-date="2026-12-09" data-month="2026-12" data-cat="9" data-series="" data-dive="0" data-verify="仮" data-search="2026-12-09  ネットでよく観る風景 内省・節目の宣言・対人・心境メモ  本文未確認(検索未登録)のため仮分類" title="本文未確認(検索未登録)のため仮分類">
+            <time class="entry-date" datetime="2026-12-09">2026-12-09 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/09.html#2026120901">ネットでよく観る風景</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+          <li class="entry-item" data-id="197" data-date="2026-12-23" data-month="2026-12" data-cat="9" data-series="" data-dive="0" data-verify="仮" data-search="2026-12-23  お互いの優しさが噛み合わないとき 内省・節目の宣言・対人・心境メモ  本文未確認(アクセス拒否)のため仮分類" title="本文未確認(アクセス拒否)のため仮分類">
+            <time class="entry-date" datetime="2026-12-23">2026-12-23 (水)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/23.html#2026122301">お互いの優しさが噛み合わないとき</a> <span class="badge badge-provisional" title="本文未確認のためタイトルからの仮分類">仮</span></div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cat-section" id="cat-10" data-cat-section="10">
+        <div class="cat-header">
+          <h2>10. サイト運営・医療記録・日常・読書・その他 <span class="cat-count" data-cat-count="10">12 件</span></h2>
+          <p class="cat-desc">ご挨拶、サイト名変更、入院・手術・診断書、読書感想、スポーツ観戦、温泉など。</p>
+        </div>
+        <ul class="entry-list">
+          <li class="entry-item" data-id="1" data-date="2026-01-01" data-month="2026-01" data-cat="10" data-series="" data-dive="0" data-verify="確定" data-search="2026-01-01  新年のご挨拶 サイト運営・医療記録・日常・読書・その他  ">
+            <time class="entry-date" datetime="2026-01-01">2026-01-01 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/01.html#2026010101">新年のご挨拶</a></div>
+          </li>
+          <li class="entry-item" data-id="24" data-date="2026-01-25" data-month="2026-01" data-cat="10" data-series="医療・手術・診断書" data-dive="0" data-verify="確定" data-search="2026-01-25  入院しました サイト運営・医療記録・日常・読書・その他 医療・手術・診断書 ">
+            <time class="entry-date" datetime="2026-01-25">2026-01-25 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/25.html#2026012502">入院しました</a> <span class="badge badge-series">医療・手術・診断書</span></div>
+          </li>
+          <li class="entry-item" data-id="26" data-date="2026-01-27" data-month="2026-01" data-cat="10" data-series="医療・手術・診断書" data-dive="0" data-verify="確定" data-search="2026-01-27  手術を終えて現在経過観察中です サイト運営・医療記録・日常・読書・その他 医療・手術・診断書 ">
+            <time class="entry-date" datetime="2026-01-27">2026-01-27 (火)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/27.html#2026012702">手術を終えて現在経過観察中です</a> <span class="badge badge-series">医療・手術・診断書</span></div>
+          </li>
+          <li class="entry-item" data-id="28" data-date="2026-01-29" data-month="2026-01" data-cat="10" data-series="医療・手術・診断書" data-dive="0" data-verify="確定" data-search="2026-01-29  退院しました サイト運営・医療記録・日常・読書・その他 医療・手術・診断書 ">
+            <time class="entry-date" datetime="2026-01-29">2026-01-29 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/29.html#2026012902">退院しました</a> <span class="badge badge-series">医療・手術・診断書</span></div>
+          </li>
+          <li class="entry-item" data-id="29" data-date="2026-01-29" data-month="2026-01" data-cat="10" data-series="" data-dive="0" data-verify="確定" data-search="2026-01-29  サイト名を変えました サイト運営・医療記録・日常・読書・その他  ">
+            <time class="entry-date" datetime="2026-01-29">2026-01-29 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/29.html#2026012903">サイト名を変えました</a></div>
+          </li>
+          <li class="entry-item" data-id="31" data-date="2026-01-30" data-month="2026-01" data-cat="10" data-series="医療・手術・診断書" data-dive="0" data-verify="確定" data-search="2026-01-30  26 日の手術のこと サイト運営・医療記録・日常・読書・その他 医療・手術・診断書 ">
+            <time class="entry-date" datetime="2026-01-30">2026-01-30 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202601/30.html#2026013002">26 日の手術のこと</a> <span class="badge badge-series">医療・手術・診断書</span></div>
+          </li>
+          <li class="entry-item" data-id="42" data-date="2026-02-12" data-month="2026-02" data-cat="10" data-series="医療・手術・診断書" data-dive="0" data-verify="確定" data-search="2026-02-12  病院にて サイト運営・医療記録・日常・読書・その他 医療・手術・診断書 ">
+            <time class="entry-date" datetime="2026-02-12">2026-02-12 (木)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/12.html#2026021201">病院にて</a> <span class="badge badge-series">医療・手術・診断書</span></div>
+          </li>
+          <li class="entry-item" data-id="43" data-date="2026-02-13" data-month="2026-02" data-cat="10" data-series="" data-dive="0" data-verify="確定" data-search="2026-02-13  田中圭一氏のよみこを読んだ サイト運営・医療記録・日常・読書・その他  ">
+            <time class="entry-date" datetime="2026-02-13">2026-02-13 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202602/13.html#2026021301">田中圭一氏のよみこを読んだ</a></div>
+          </li>
+          <li class="entry-item" data-id="65" data-date="2026-05-02" data-month="2026-05" data-cat="10" data-series="医療・手術・診断書" data-dive="0" data-verify="確定" data-search="2026-05-02  診断書を受け取りに行きました サイト運営・医療記録・日常・読書・その他 医療・手術・診断書 ">
+            <time class="entry-date" datetime="2026-05-02">2026-05-02 (土)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202605/02.html#2026050201">診断書を受け取りに行きました</a> <span class="badge badge-series">医療・手術・診断書</span></div>
+          </li>
+          <li class="entry-item" data-id="91" data-date="2026-07-10" data-month="2026-07" data-cat="10" data-series="" data-dive="0" data-verify="確定" data-search="2026-07-10  わが友マキアヴェッリの一節に思う サイト運営・医療記録・日常・読書・その他  ">
+            <time class="entry-date" datetime="2026-07-10">2026-07-10 (金)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202607/10.html#2026071001">わが友マキアヴェッリの一節に思う</a></div>
+          </li>
+          <li class="entry-item" data-id="119" data-date="2026-08-16" data-month="2026-08" data-cat="10" data-series="" data-dive="0" data-verify="確定" data-search="2026-08-16  今年の近畿総体男子ハンドボールの覇者は沖縄興南 サイト運営・医療記録・日常・読書・その他  ">
+            <time class="entry-date" datetime="2026-08-16">2026-08-16 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202608/16.html#2026081601">今年の近畿総体男子ハンドボールの覇者は沖縄興南</a></div>
+          </li>
+          <li class="entry-item" data-id="190" data-date="2026-12-06" data-month="2026-12" data-cat="10" data-series="" data-dive="1" data-verify="確定" data-search="2026-12-06 #266 dive #266 今の時期なんつったって温泉ですよね温泉 サイト運営・医療記録・日常・読書・その他  ">
+            <time class="entry-date" datetime="2026-12-06">2026-12-06 (日)</time>
+            <div class="entry-main"><a class="entry-link" href="https://orzbruford.jp/202612/06.html#2026120601">Dive #266 今の時期なんつったって温泉ですよね温泉</a></div>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="chrono-wrap" id="chrono-container" hidden aria-label="時系列一覧">
+      <div class="cat-header">
+        <h2 id="chrono-heading">時系列一覧 <span class="cat-count" id="chrono-count">0 件</span></h2>
+      </div>
+      <ul class="entry-list" id="chrono-list"></ul>
+    </section>
+
+    <div class="empty-msg" id="empty-msg" hidden>
+      条件に一致するエントリーは見つかりませんでした。「条件をリセット」からやり直してください。
+    </div>
+
+    <footer class="footer-area">
+      <ul class="footer">
+        <li><a href="index.html">戻る</a></li>
+        <li><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">ページ先頭へ</a></li>
+      </ul>
+      <p style="margin:0;">&copy;2026 mitsugu oyama (a.k.a. OrzBruford, miyamafukashi, OrzDiver)</p>
+    </footer>
+  </div>
+
+  <script id="entries-data" type="application/json">[{"id": 1, "d": "2026-01-01", "w": "木", "m": "2026-01", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "", "dn": "", "v": "確定", "t": "新年のご挨拶", "u": "https://orzbruford.jp/202601/01.html#2026010101", "n": ""}, {"id": 2, "d": "2026-01-02", "w": "金", "m": "2026-01", "c": "8", "cn": "AI 創作・キャラクター・人物像の整理", "s": "人物像の整理", "dn": "", "v": "確定", "t": "年明けなので人物像のスナップショット", "u": "https://orzbruford.jp/202601/02.html#2026010201", "n": ""}, {"id": 3, "d": "2026-01-03", "w": "土", "m": "2026-01", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "ダイビングは廃れてるの？", "dn": "#101", "v": "確定", "t": "dive #101 ダイビングは廃れてるの？", "u": "https://orzbruford.jp/202601/03.html#2026010301", "n": ""}, {"id": 4, "d": "2026-01-03", "w": "土", "m": "2026-01", "c": "8", "cn": "AI 創作・キャラクター・人物像の整理", "s": "", "dn": "#102", "v": "確定", "t": "dive #102 久しぶりのキャラクター生成", "u": "https://orzbruford.jp/202601/03.html#2026010302", "n": ""}, {"id": 5, "d": "2026-01-04", "w": "日", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#103", "v": "確定", "t": "dive #103 ダイバーとしての個人史 #0", "u": "https://orzbruford.jp/202601/04.html#2026010401", "n": ""}, {"id": 6, "d": "2026-01-04", "w": "日", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#104", "v": "確定", "t": "dive #104 ダイバーとしての個人史 #1", "u": "https://orzbruford.jp/202601/04.html#2026010402", "n": ""}, {"id": 7, "d": "2026-01-05", "w": "月", "m": "2026-01", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "ダイビングは廃れてるの？", "dn": "#105", "v": "確定", "t": "dive #105 ダイビングは廃れてるの？ part 2", "u": "https://orzbruford.jp/202601/05.html#2026010501", "n": ""}, {"id": 8, "d": "2026-01-06", "w": "火", "m": "2026-01", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "", "dn": "#106", "v": "仮", "t": "dive #106 金が無い時に買うしか選択肢ないもんを発表するな！！(血涙)", "u": "https://orzbruford.jp/202601/06.html#2026010601", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 10, "d": "2026-01-10", "w": "土", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#107", "v": "確定", "t": "dive #107 ダイバーとしての個人史 #2 バディについて (1)", "u": "https://orzbruford.jp/202601/10.html#2026011001", "n": ""}, {"id": 11, "d": "2026-01-11", "w": "日", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#108", "v": "確定", "t": "dive #108 ダイバーとしての個人史 #2 バディについて (2)", "u": "https://orzbruford.jp/202601/11.html#2026011101", "n": ""}, {"id": 12, "d": "2026-01-12", "w": "月", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#109", "v": "確定", "t": "dive #109 ダイバーとしての個人史 #2 バディについて (3)", "u": "https://orzbruford.jp/202601/12.html#2026011201", "n": ""}, {"id": 13, "d": "2026-01-13", "w": "火", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#110", "v": "確定", "t": "dive #110 ダイバーとしての個人史 #2 バディについて (4)", "u": "https://orzbruford.jp/202601/13.html#2026011301", "n": ""}, {"id": 14, "d": "2026-01-14", "w": "水", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#111", "v": "確定", "t": "dive #111 パワーインフレーターのプラグとカプラーと師匠の説教", "u": "https://orzbruford.jp/202601/14.html#2026011401", "n": ""}, {"id": 15, "d": "2026-01-16", "w": "金", "m": "2026-01", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "我妻さん記事への所感", "dn": "#112", "v": "確定", "t": "dive #112 padi インストラクターの我妻さんの 15 日のエントリーを読んで", "u": "https://orzbruford.jp/202601/16.html#2026011601", "n": ""}, {"id": 16, "d": "2026-01-18", "w": "日", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#113", "v": "確定", "t": "dive #113 1990 年 3 月 21 日 和歌山県白浜町円月島の意味", "u": "https://orzbruford.jp/202601/18.html#2026011801", "n": ""}, {"id": 17, "d": "2026-01-19", "w": "月", "m": "2026-01", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "住崎インシデント", "dn": "#114", "v": "確定", "t": "dive #114 1999 年 3 月 21 日 和歌山県串本町住崎のこと", "u": "https://orzbruford.jp/202601/19.html#2026011901", "n": ""}, {"id": 18, "d": "2026-01-21", "w": "水", "m": "2026-01", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#115", "v": "確定", "t": "dive #115 レジェンドたちとその次の世代の強さの根源を推察する", "u": "https://orzbruford.jp/202601/21.html#2026012101", "n": ""}, {"id": 19, "d": "2026-01-22", "w": "木", "m": "2026-01", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "我妻さん記事への所感", "dn": "#116", "v": "確定", "t": "dive #116 padi インストラクターの我妻さんの 22 日のエントリーを読んで", "u": "https://orzbruford.jp/202601/22.html#2026012201", "n": ""}, {"id": 20, "d": "2026-01-22", "w": "木", "m": "2026-01", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "", "dn": "#117", "v": "確定", "t": "dive #117 1981 年版 naui ダイブテーブルが届いた", "u": "https://orzbruford.jp/202601/22.html#2026012202", "n": "2026-02-01 #124で訂正あり"}, {"id": 21, "d": "2026-01-23", "w": "金", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#118", "v": "確定", "t": "dive #118 ダイバーとしての個人史 #2 バディについて (5)", "u": "https://orzbruford.jp/202601/23.html#2026012301", "n": ""}, {"id": 22, "d": "2026-01-24", "w": "土", "m": "2026-01", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#119", "v": "確定", "t": "dive #119 【試論】レスキューコースとは", "u": "https://orzbruford.jp/202601/24.html#2026012401", "n": ""}, {"id": 23, "d": "2026-01-25", "w": "日", "m": "2026-01", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#120", "v": "確定", "t": "dive #120 帰還宣言！！", "u": "https://orzbruford.jp/202601/25.html#2026012501", "n": ""}, {"id": 24, "d": "2026-01-25", "w": "日", "m": "2026-01", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "医療・手術・診断書", "dn": "", "v": "確定", "t": "入院しました", "u": "https://orzbruford.jp/202601/25.html#2026012502", "n": ""}, {"id": 25, "d": "2026-01-27", "w": "火", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#121", "v": "確定", "t": "dive #121 ダイバーとしての個人史 #2 バディについて (6)", "u": "https://orzbruford.jp/202601/27.html#2026012701", "n": ""}, {"id": 26, "d": "2026-01-27", "w": "火", "m": "2026-01", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "医療・手術・診断書", "dn": "", "v": "確定", "t": "手術を終えて現在経過観察中です", "u": "https://orzbruford.jp/202601/27.html#2026012702", "n": ""}, {"id": 27, "d": "2026-01-29", "w": "木", "m": "2026-01", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#122", "v": "確定", "t": "dive #122 臆病者の日記", "u": "https://orzbruford.jp/202601/29.html#2026012901", "n": ""}, {"id": 28, "d": "2026-01-29", "w": "木", "m": "2026-01", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "医療・手術・診断書", "dn": "", "v": "確定", "t": "退院しました", "u": "https://orzbruford.jp/202601/29.html#2026012902", "n": ""}, {"id": 29, "d": "2026-01-29", "w": "木", "m": "2026-01", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "", "dn": "", "v": "確定", "t": "サイト名を変えました", "u": "https://orzbruford.jp/202601/29.html#2026012903", "n": ""}, {"id": 30, "d": "2026-01-30", "w": "金", "m": "2026-01", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#123", "v": "仮", "t": "dive #123 二人のこと", "u": "https://orzbruford.jp/202601/30.html#2026013001", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 31, "d": "2026-01-30", "w": "金", "m": "2026-01", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "医療・手術・診断書", "dn": "", "v": "確定", "t": "26 日の手術のこと", "u": "https://orzbruford.jp/202601/30.html#2026013002", "n": ""}, {"id": 32, "d": "2026-02-01", "w": "日", "m": "2026-02", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "", "dn": "#124", "v": "確定", "t": "Dive #124 Dive #117 の間違い", "u": "https://orzbruford.jp/202602/01.html#2026020101", "n": "タイトル内Dive番号二重記載 / 2026-01-22 #117の訂正記事"}, {"id": 33, "d": "2026-02-03", "w": "火", "m": "2026-02", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#125", "v": "確定", "t": "Dive #125 ぼくにとってのダイビングってなんだろう", "u": "https://orzbruford.jp/202602/03.html#2026020301", "n": ""}, {"id": 34, "d": "2026-02-04", "w": "水", "m": "2026-02", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#126", "v": "確定", "t": "Dive #126 ぼくが受け入れられないもの", "u": "https://orzbruford.jp/202602/04.html#2026020401", "n": ""}, {"id": 35, "d": "2026-02-05", "w": "木", "m": "2026-02", "c": "8", "cn": "AI 創作・キャラクター・人物像の整理", "s": "", "dn": "#127", "v": "仮", "t": "Dive #127 とても可愛くできてしまったので", "u": "https://orzbruford.jp/202602/05.html#2026020501", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 36, "d": "2026-02-06", "w": "金", "m": "2026-02", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#128", "v": "仮", "t": "Dive #128 同じ轍を踏みそう", "u": "https://orzbruford.jp/202602/06.html#2026020601", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 37, "d": "2026-02-07", "w": "土", "m": "2026-02", "c": "8", "cn": "AI 創作・キャラクター・人物像の整理", "s": "人物像の整理", "dn": "", "v": "確定", "t": "2 月に入って 1 週間経ったのでまた人物像の整理", "u": "https://orzbruford.jp/202602/07.html#2026020701", "n": ""}, {"id": 38, "d": "2026-02-08", "w": "日", "m": "2026-02", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "住崎インシデント", "dn": "#129", "v": "確定", "t": "Dive #129 1999 年 3 月 21 日住崎ふたたび", "u": "https://orzbruford.jp/202602/08.html#2026020801", "n": ""}, {"id": 39, "d": "2026-02-09", "w": "月", "m": "2026-02", "c": "8", "cn": "AI 創作・キャラクター・人物像の整理", "s": "住崎インシデント", "dn": "#130", "v": "確定", "t": "Dive #130 住崎の件が一山越えたと思ったのでまた人物像をまとめてもらった", "u": "https://orzbruford.jp/202602/09.html#2026020901", "n": ""}, {"id": 40, "d": "2026-02-10", "w": "火", "m": "2026-02", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#131", "v": "確定", "t": "Dive #131 帰還宣言", "u": "https://orzbruford.jp/202602/10.html#2026021001", "n": ""}, {"id": 41, "d": "2026-02-11", "w": "水", "m": "2026-02", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#132", "v": "確定", "t": "Dive #132 ぼくの 2004 年 第 1 章の終わりと 2025 年 第 2 章の始まりの物語", "u": "https://orzbruford.jp/202602/11.html#2026021101", "n": "Dive番号重複(#132)"}, {"id": 42, "d": "2026-02-12", "w": "木", "m": "2026-02", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "医療・手術・診断書", "dn": "", "v": "確定", "t": "病院にて", "u": "https://orzbruford.jp/202602/12.html#2026021201", "n": ""}, {"id": 43, "d": "2026-02-13", "w": "金", "m": "2026-02", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "", "dn": "", "v": "確定", "t": "田中圭一氏のよみこを読んだ", "u": "https://orzbruford.jp/202602/13.html#2026021301", "n": ""}, {"id": 44, "d": "2026-02-16", "w": "月", "m": "2026-02", "c": "8", "cn": "AI 創作・キャラクター・人物像の整理", "s": "住崎インシデント", "dn": "#132", "v": "確定", "t": "Dive #132 AI 生成画像で眺めるぼくの住崎からの再浮上", "u": "https://orzbruford.jp/202602/16.html#2026021601", "n": "Dive番号重複(#132)"}, {"id": 45, "d": "2026-02-23", "w": "月", "m": "2026-02", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#133", "v": "確定", "t": "Dive #133 串本日記 202602", "u": "https://orzbruford.jp/202602/23.html#2026022301", "n": ""}, {"id": 46, "d": "2026-02-24", "w": "火", "m": "2026-02", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#134", "v": "確定", "t": "Dive #134 串本日記 202602", "u": "https://orzbruford.jp/202602/24.html#2026022401", "n": ""}, {"id": 47, "d": "2026-02-27", "w": "金", "m": "2026-02", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#135", "v": "確定", "t": "Dive #135 串本日記 202602", "u": "https://orzbruford.jp/202602/27.html#2026022701", "n": ""}, {"id": 48, "d": "2026-02-28", "w": "土", "m": "2026-02", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#136", "v": "確定", "t": "Dive #136 串本日記 202602", "u": "https://orzbruford.jp/202602/28.html#2026022801", "n": ""}, {"id": 49, "d": "2026-03-01", "w": "日", "m": "2026-03", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#137", "v": "確定", "t": "Dive #137 串本日記 202602", "u": "https://orzbruford.jp/202603/01.html#2026030101", "n": ""}, {"id": 50, "d": "2026-03-03", "w": "火", "m": "2026-03", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#138", "v": "確定", "t": "Dive #138 串本日記 202602", "u": "https://orzbruford.jp/202603/03.html#2026030301", "n": ""}, {"id": 51, "d": "2026-03-05", "w": "木", "m": "2026-03", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#139", "v": "確定", "t": "Dive #139 串本日記 202602", "u": "https://orzbruford.jp/202603/05.html#2026030501", "n": ""}, {"id": 52, "d": "2026-03-07", "w": "土", "m": "2026-03", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#140", "v": "確定", "t": "Dive #140 串本日記 202602", "u": "https://orzbruford.jp/202603/07.html#2026030701", "n": ""}, {"id": 53, "d": "2026-03-09", "w": "月", "m": "2026-03", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#141", "v": "確定", "t": "Dive #141 串本日記 202602", "u": "https://orzbruford.jp/202603/09.html#2026030901", "n": ""}, {"id": 54, "d": "2026-03-11", "w": "水", "m": "2026-03", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#142", "v": "確定", "t": "Dive #142 串本日記 202602", "u": "https://orzbruford.jp/202603/11.html#2026031101", "n": ""}, {"id": 55, "d": "2026-03-12", "w": "木", "m": "2026-03", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "串本日記 202602", "dn": "#153", "v": "確定", "t": "Dive #153 串本日記 202602 実質的な最終日", "u": "https://orzbruford.jp/202603/12.html#2026031201", "n": "Dive番号重複(#153) / #142と#144の間で#153(#143欠番候補)"}, {"id": 56, "d": "2026-03-15", "w": "日", "m": "2026-03", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#144", "v": "確定", "t": "Dive #144 自分自身の分析から始まりビギナーダイバーを取り巻く環境と構造的課題について", "u": "https://orzbruford.jp/202603/15.html#2026031501", "n": ""}, {"id": 57, "d": "2026-03-20", "w": "金", "m": "2026-03", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#145", "v": "確定", "t": "Dive #145 引退", "u": "https://orzbruford.jp/202603/20.html#2026032001", "n": ""}, {"id": 58, "d": "2026-03-25", "w": "水", "m": "2026-03", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#146", "v": "確定", "t": "Dive #146 シャローウォーターブラックアウトその後", "u": "https://orzbruford.jp/202603/25.html#2026032501", "n": ""}, {"id": 59, "d": "2026-03-29", "w": "日", "m": "2026-03", "c": "8", "cn": "AI 創作・キャラクター・人物像の整理", "s": "", "dn": "#147", "v": "確定", "t": "Dive #147 なぜ葵ちゃんはぼくなのか", "u": "https://orzbruford.jp/202603/29.html#2026032901", "n": ""}, {"id": 60, "d": "2026-04-03", "w": "金", "m": "2026-04", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#148", "v": "仮", "t": "Dive #148 仕事が終わった……そんな気もしていました", "u": "https://orzbruford.jp/202604/03.html#2026040301", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 61, "d": "2026-04-05", "w": "日", "m": "2026-04", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#149", "v": "確定", "t": "Dive #149 タンクバルブ絡みのトラブル", "u": "https://orzbruford.jp/202604/05.html#2026040501", "n": ""}, {"id": 62, "d": "2026-04-09", "w": "木", "m": "2026-04", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "住崎インシデント", "dn": "#150", "v": "確定", "t": "Dive #150 1999 年 3 月 21 日串本住崎でのぼく自身が関係する重大インシデントの解析スナップショット", "u": "https://orzbruford.jp/202604/09.html#2026040901", "n": ""}, {"id": 65, "d": "2026-05-02", "w": "土", "m": "2026-05", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "医療・手術・診断書", "dn": "", "v": "確定", "t": "診断書を受け取りに行きました", "u": "https://orzbruford.jp/202605/02.html#2026050201", "n": ""}, {"id": 66, "d": "2026-05-03", "w": "日", "m": "2026-05", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "", "v": "確定", "t": "今日と39年前の OW 講習中の絵日記", "u": "https://orzbruford.jp/202605/03.html#2026050301", "n": ""}, {"id": 67, "d": "2026-05-04", "w": "月", "m": "2026-05", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "フルフェイスマスク", "dn": "#153", "v": "確定", "t": "Dive #153 「息継ぎなしで潜れるマスク」は本当に安全？", "u": "https://orzbruford.jp/202605/04.html#2026050401", "n": "Dive番号重複(#153)"}, {"id": 68, "d": "2026-05-05", "w": "火", "m": "2026-05", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "", "dn": "#154", "v": "確定", "t": "Dive #154 スノーケリングを安全に楽しむために、というサイトを作りました", "u": "https://orzbruford.jp/202605/05.html#2026050501", "n": ""}, {"id": 69, "d": "2026-05-11", "w": "月", "m": "2026-05", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "#155", "v": "確定", "t": "Dive #155 絵日記 1994/06/02(Thu) みなべショウガセ -40m パニックダイバーへの介入", "u": "https://orzbruford.jp/202605/11.html#2026051101", "n": ""}, {"id": 70, "d": "2026-05-12", "w": "火", "m": "2026-05", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#156", "v": "確定", "t": "Dive #156 ダニング＝クルーガー曲線とダイバー", "u": "https://orzbruford.jp/202605/12.html#2026051201", "n": ""}, {"id": 71, "d": "2026-05-14", "w": "木", "m": "2026-05", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#157", "v": "確定", "t": "Dive #157 海と責任とプロフェッショナリズム", "u": "https://orzbruford.jp/202605/14.html#2026051401", "n": ""}, {"id": 72, "d": "2026-05-15", "w": "金", "m": "2026-05", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#158", "v": "仮", "t": "Dive #158 自信を無くして泣いている君へ", "u": "https://orzbruford.jp/202605/15.html#2026051501", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 73, "d": "2026-05-16", "w": "土", "m": "2026-05", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#159", "v": "確定", "t": "Dive #159 今のダイバーは緊急スイミングアセントができないが、それは彼らが悪いわけでなないという話", "u": "https://orzbruford.jp/202605/16.html#2026051601", "n": ""}, {"id": 74, "d": "2026-05-24", "w": "日", "m": "2026-05", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "", "dn": "#160", "v": "確定", "t": "Dive #160 Cressi GARA TURBO BOOST を買ってしまった", "u": "https://orzbruford.jp/202605/24.html#2026052401", "n": ""}, {"id": 75, "d": "2026-05-30", "w": "土", "m": "2026-05", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#161", "v": "確定", "t": "Dive #161 ブルーオーシャンフェス 2026 に行ってきた", "u": "https://orzbruford.jp/202605/30.html#2026053001", "n": ""}, {"id": 76, "d": "2026-06-05", "w": "金", "m": "2026-06", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#162", "v": "仮", "t": "Dive #162 捨てなくてよかった", "u": "https://orzbruford.jp/202606/05.html#2026060501", "n": "本文未確認(検索未登録)のため仮分類 / 元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 77, "d": "2026-06-08", "w": "月", "m": "2026-06", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "漂流対策電子デバイス", "dn": "#163", "v": "確定", "t": "Dive #163 漂流対策電子デバイス (1) SEAKER-L3 まとめ", "u": "https://orzbruford.jp/202606/08.html#2026060801", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 79, "d": "2026-06-10", "w": "水", "m": "2026-06", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#165", "v": "確定", "t": "Dive #165 エントリー準備中の意図しない落水及び呼吸ガス供給不能状態に関するインシデント報告書", "u": "https://orzbruford.jp/202606/10.html#2026061001", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 80, "d": "2026-06-13", "w": "土", "m": "2026-06", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#166", "v": "確定", "t": "Dive #166 エントリー可否判断と認知飽和", "u": "https://orzbruford.jp/202606/13.html#2026061301", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 81, "d": "2026-06-15", "w": "月", "m": "2026-06", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#167", "v": "確定", "t": "Dive #167 和歌山県串本町 浅地 インシデント報告書", "u": "https://orzbruford.jp/202606/15.html#2026061501", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 82, "d": "2026-06-17", "w": "水", "m": "2026-06", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "漂流対策電子デバイス", "dn": "#168", "v": "確定", "t": "Dive #168 漂流対策電子デバイス (2) Garmin inReach Mini 2 まとめ", "u": "https://orzbruford.jp/202606/17.html#2026061701", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 83, "d": "2026-06-21", "w": "日", "m": "2026-06", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "エアーステーション", "dn": "#169", "v": "確定", "t": "Dive #169 エアーステーションからいろいろ想う", "u": "https://orzbruford.jp/202606/21.html#2026062101", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 84, "d": "2026-06-22", "w": "月", "m": "2026-06", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "漂流対策電子デバイス", "dn": "#170", "v": "確定", "t": "Dive #170 漂流対策電子デバイス (3) Garmin Descent S1 Buoy まとめ", "u": "https://orzbruford.jp/202606/22.html#2026062201", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 85, "d": "2026-06-24", "w": "水", "m": "2026-06", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "我妻さん記事への所感", "dn": "#171", "v": "確定", "t": "Dive #171 今日 24 日の浜松の我妻さんのブログを読んでぼくのダイバーとしての人生を振り返ってみる", "u": "https://orzbruford.jp/202606/24.html#2026062401", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 86, "d": "2026-06-25", "w": "木", "m": "2026-06", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "住崎インシデント", "dn": "#172", "v": "確定", "t": "Dive #172 未知の無呼吸状態への耐性の形成と 1999 年住崎の追加検討", "u": "https://orzbruford.jp/202606/25.html#2026062501", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 87, "d": "2026-06-27", "w": "土", "m": "2026-06", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#173", "v": "確定", "t": "Dive #173 そもそもぼくたちは好き勝手に潜っているわけではないですよというお話", "u": "https://orzbruford.jp/202606/27.html#2026062701", "n": "元HTMLのbaseパス(202601/)を202606/に補正"}, {"id": 88, "d": "2026-07-02", "w": "木", "m": "2026-07", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#174", "v": "確定", "t": "Dive #174 1999 年 3 月 21 日の白浜円月島で高橋 CMAS コースディレクターがなんでぼくにあのレスキュートレーニングをするに至ったのか想像してみた", "u": "https://orzbruford.jp/202607/02.html#2026070201", "n": "年号要確認(白浜円月島: #113は1990年、#174は1999年)"}, {"id": 89, "d": "2026-07-05", "w": "日", "m": "2026-07", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "", "v": "確定", "t": "19歳の夏、下山の夏", "u": "https://orzbruford.jp/202607/05.html#2026070501", "n": ""}, {"id": 90, "d": "2026-07-09", "w": "木", "m": "2026-07", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#xxx", "v": "確定", "t": "Dive #xxx 公開しなかった日記 〜ぼくの命の軽さ〜", "u": "https://orzbruford.jp/202607/09.html#2026070901", "n": "番号#xxx"}, {"id": 91, "d": "2026-07-10", "w": "金", "m": "2026-07", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "", "dn": "", "v": "確定", "t": "わが友マキアヴェッリの一節に思う", "u": "https://orzbruford.jp/202607/10.html#2026071001", "n": ""}, {"id": 92, "d": "2026-07-11", "w": "土", "m": "2026-07", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "", "v": "確定", "t": "ぼくが初めて泳げた日", "u": "https://orzbruford.jp/202607/11.html#2026071101", "n": ""}, {"id": 93, "d": "2026-07-12", "w": "日", "m": "2026-07", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "フルフェイスマスク", "dn": "#175", "v": "確定", "t": "Dive #175 スノーケリング用フルフェイスマスクについて再び", "u": "https://orzbruford.jp/202607/12.html#2026071201", "n": ""}, {"id": 94, "d": "2026-07-13", "w": "月", "m": "2026-07", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#176", "v": "確定", "t": "Dive #176 今の沖縄のダイビングシーンって", "u": "https://orzbruford.jp/202607/13.html#2026071301", "n": ""}, {"id": 95, "d": "2026-07-14", "w": "火", "m": "2026-07", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#177", "v": "確定", "t": "Dive #177 師匠が串本で取り組んできたこと", "u": "https://orzbruford.jp/202607/14.html#2026071401", "n": "元HTML曜日表記(月)≠実曜日(火)"}, {"id": 96, "d": "2026-07-18", "w": "土", "m": "2026-07", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#178", "v": "確定", "t": "Dive #178 潜水指導団体って結局何？", "u": "https://orzbruford.jp/202607/18.html#2026071801", "n": ""}, {"id": 97, "d": "2026-07-19", "w": "日", "m": "2026-07", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#179", "v": "確定", "t": "Dive #179 安全文化の外側で", "u": "https://orzbruford.jp/202607/19.html#2026071901", "n": ""}, {"id": 98, "d": "2026-07-24", "w": "金", "m": "2026-07", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#180", "v": "確定", "t": "Dive #180 レスキュースペシャルティで何をするのか 〜NAUI の場合〜", "u": "https://orzbruford.jp/202607/24.html#2026072401", "n": ""}, {"id": 99, "d": "2026-07-25", "w": "土", "m": "2026-07", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#181", "v": "確定", "t": "Dive #181 Dive #181 店のシャッターを下ろしてから 〜ダイバーはどこから安心できるか〜", "u": "https://orzbruford.jp/202607/25.html#2026072501", "n": "タイトル内Dive番号二重記載"}, {"id": 100, "d": "2026-07-25", "w": "土", "m": "2026-07", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#182", "v": "確定", "t": "Dive #182 安全への願い", "u": "https://orzbruford.jp/202607/25.html#2026072502", "n": ""}, {"id": 101, "d": "2026-07-26", "w": "日", "m": "2026-07", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#183", "v": "確定", "t": "Dive #183 尊敬する 4 人のインストラクター", "u": "https://orzbruford.jp/202607/26.html#2026072601", "n": ""}, {"id": 102, "d": "2026-07-26", "w": "日", "m": "2026-07", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#184", "v": "確定", "t": "Dive #184 ゲストの命を背負うこと そしてぼく自身の崩壊", "u": "https://orzbruford.jp/202607/26.html#2026072602", "n": ""}, {"id": 103, "d": "2026-07-27", "w": "月", "m": "2026-07", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#185", "v": "確定", "t": "Dive #185 いいかげんに危険と安全に関する話から引退したい", "u": "https://orzbruford.jp/202607/27.html#2026072701", "n": ""}, {"id": 104, "d": "2026-07-29", "w": "水", "m": "2026-07", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "知恵袋回答", "dn": "#186", "v": "確定", "t": "Dive #186 知恵袋でインストラクターになりたいという若者に答えて", "u": "https://orzbruford.jp/202607/29.html#2026072901", "n": ""}, {"id": 105, "d": "2026-07-30", "w": "木", "m": "2026-07", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#187", "v": "確定", "t": "Dive #187 ぼくがインストラクターや開業を目指す方向にベクトルが向かったきっかけ そして願い", "u": "https://orzbruford.jp/202607/30.html#2026073001", "n": ""}, {"id": 106, "d": "2026-07-31", "w": "金", "m": "2026-07", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "", "dn": "#188", "v": "確定", "t": "Dive #188 ダイビング・カリキュレーターの紹介再び", "u": "https://orzbruford.jp/202607/31.html#2026073101", "n": ""}, {"id": 107, "d": "2026-08-02", "w": "日", "m": "2026-08", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "", "v": "確定", "t": "ぼくの思考とテキストは常に未完成", "u": "https://orzbruford.jp/202608/02.html#2026080201", "n": ""}, {"id": 108, "d": "2026-08-03", "w": "月", "m": "2026-08", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#189", "v": "確定", "t": "Dive #189 年間本数自慢に始まり荷重労働の問題について", "u": "https://orzbruford.jp/202608/03.html#2026080301", "n": "「荷重労働」表記"}, {"id": 109, "d": "2026-08-04", "w": "火", "m": "2026-08", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "インストラクターの仕事とは", "dn": "#190", "v": "確定", "t": "Dive #190 インストラクターの仕事とは", "u": "https://orzbruford.jp/202608/04.html#2026080401", "n": ""}, {"id": 110, "d": "2026-08-05", "w": "水", "m": "2026-08", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "インストラクターの仕事とは", "dn": "#191", "v": "確定", "t": "Dive #191 インストラクターの仕事とは Part 2 〜昨日の反省から考えたこと〜", "u": "https://orzbruford.jp/202608/05.html#2026080501", "n": "「インストラクターの仕事とは Part 2」重複"}, {"id": 111, "d": "2026-08-09", "w": "日", "m": "2026-08", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "ダイバーの定義について", "dn": "#192", "v": "確定", "t": "Dive #192 ダイバーの定義について Part 1", "u": "https://orzbruford.jp/202608/09.html#2026080901", "n": ""}, {"id": 112, "d": "2026-08-10", "w": "月", "m": "2026-08", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "ダイバーの定義について", "dn": "#193", "v": "確定", "t": "Dive #193 ダイバーの定義について Part 2", "u": "https://orzbruford.jp/202608/10.html#2026081001", "n": ""}, {"id": 113, "d": "2026-08-11", "w": "火", "m": "2026-08", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#194", "v": "確定", "t": "Dive #194 ダイバーとしての個人史 #3 昔よく見られたショップ文化", "u": "https://orzbruford.jp/202608/11.html#2026081101", "n": ""}, {"id": 114, "d": "2026-08-12", "w": "水", "m": "2026-08", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "知恵袋回答", "dn": "#195", "v": "確定", "t": "Dive #195 知恵袋でインストラクターになりたいという高校 2 年生の若者に答えて", "u": "https://orzbruford.jp/202608/12.html#2026081201", "n": ""}, {"id": 115, "d": "2026-08-13", "w": "木", "m": "2026-08", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "11日の串本での事故", "dn": "#196", "v": "確定", "t": "Dive #196 11 日の串本での事故について Part 1", "u": "https://orzbruford.jp/202608/13.html#2026081301", "n": ""}, {"id": 116, "d": "2026-08-13", "w": "木", "m": "2026-08", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "11日の串本での事故", "dn": "#197", "v": "確定", "t": "Dive #197 11 日の串本での事故について Part 2  〜洞窟への違和感〜", "u": "https://orzbruford.jp/202608/13.html#2026081302", "n": ""}, {"id": 117, "d": "2026-08-14", "w": "金", "m": "2026-08", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#198", "v": "確定", "t": "Dive #198 ダイブマスターコースのことで嫌なことを思い出した", "u": "https://orzbruford.jp/202608/14.html#2026081401", "n": ""}, {"id": 118, "d": "2026-08-15", "w": "土", "m": "2026-08", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#199", "v": "確定", "t": "Dive #199 ダイバーとしての個人史 #4 SDML (Scuba Diving Mailing List) の頃", "u": "https://orzbruford.jp/202608/15.html#2026081501", "n": ""}, {"id": 119, "d": "2026-08-16", "w": "日", "m": "2026-08", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "", "dn": "", "v": "確定", "t": "今年の近畿総体男子ハンドボールの覇者は沖縄興南", "u": "https://orzbruford.jp/202608/16.html#2026081601", "n": ""}, {"id": 120, "d": "2026-08-16", "w": "日", "m": "2026-08", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#200", "v": "確定", "t": "Dive #200 ダイビングの中止と宙ぶらりんな気持ち", "u": "https://orzbruford.jp/202608/16.html#2026081602", "n": ""}, {"id": 121, "d": "2026-08-17", "w": "月", "m": "2026-08", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "インストラクターの仕事とは", "dn": "#201", "v": "確定", "t": "Dive #201 インストラクターの仕事とは Part 2 〜ダイバーを支えるとは〜", "u": "https://orzbruford.jp/202608/17.html#2026081701", "n": "「インストラクターの仕事とは Part 2」重複"}, {"id": 122, "d": "2026-08-18", "w": "火", "m": "2026-08", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#202", "v": "確定", "t": "Dive #202 どうしてぼくたちは「何故？」を追求するのか", "u": "https://orzbruford.jp/202608/18.html#2026081801", "n": ""}, {"id": 123, "d": "2026-08-19", "w": "水", "m": "2026-08", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#203", "v": "仮", "t": "Dive #203 Diving ALBA", "u": "https://orzbruford.jp/202608/19.html#2026081901", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 124, "d": "2026-08-20", "w": "木", "m": "2026-08", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "インストラクターの仕事とは", "dn": "#204", "v": "確定", "t": "Dive #204 インストラクターの仕事とは Part 3 〜ダイバーを支えるとは (2)〜", "u": "https://orzbruford.jp/202608/20.html#2026082001", "n": ""}, {"id": 125, "d": "2026-08-22", "w": "土", "m": "2026-08", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#205", "v": "仮", "t": "Dive #205 あれ？もしかして？いや、まさかね？", "u": "https://orzbruford.jp/202608/22.html#2026082201", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 126, "d": "2026-08-23", "w": "日", "m": "2026-08", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#206", "v": "確定", "t": "Dive #206 串本でドリフト専門店が成り立たない話", "u": "https://orzbruford.jp/202608/23.html#2026082301", "n": ""}, {"id": 127, "d": "2026-08-24", "w": "月", "m": "2026-08", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "住崎インシデント", "dn": "#207", "v": "確定", "t": "Dive #207 もしかすると 1995 年の住崎の客観的分析に気持ちがやっと追いついたかも知れない", "u": "https://orzbruford.jp/202608/24.html#2026082401", "n": "年号要確認(住崎: 他記事は1999年、#207は1995年)"}, {"id": 128, "d": "2026-08-25", "w": "火", "m": "2026-08", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "住崎インシデント", "dn": "#208", "v": "確定", "t": "Dive #208 1999 年 3 月 21 日和歌山県串本町住崎インシデントの振り返り", "u": "https://orzbruford.jp/202608/25.html#2026082501", "n": ""}, {"id": 129, "d": "2026-08-28", "w": "金", "m": "2026-08", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "認知飽和序説", "dn": "#209", "v": "確定", "t": "Dive #209 認知飽和序説 Part 1 〜序章〜", "u": "https://orzbruford.jp/202608/28.html#2026082801", "n": ""}, {"id": 130, "d": "2026-09-04", "w": "金", "m": "2026-09", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "認知飽和序説", "dn": "#210", "v": "確定", "t": "Dive #210 認知飽和序説 Part 2 〜認知過負荷とタスク飽和そして認知飽和へ〜", "u": "https://orzbruford.jp/202609/04.html#2026090401", "n": ""}, {"id": 131, "d": "2026-09-06", "w": "日", "m": "2026-09", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "#211", "v": "確定", "t": "Dive #211 絵日記 2026/09/06 (San) まだ諦めてない", "u": "https://orzbruford.jp/202609/06.html#2026090601", "n": "タイトル内(San)表記"}, {"id": 132, "d": "2026-09-07", "w": "月", "m": "2026-09", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "#212", "v": "確定", "t": "Dive #212 絵日記 2026/09/07 (Mon) 協調運動障害とスクーバダイビング 〜ビーチダイブ実施の可能性と実現に向けて〜", "u": "https://orzbruford.jp/202609/07.html#2026090701", "n": ""}, {"id": 133, "d": "2026-09-07", "w": "月", "m": "2026-09", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#213", "v": "確定", "t": "Dive #213 なぜ今回のリトレーニングに師匠を選ばなかったのか。", "u": "https://orzbruford.jp/202609/07.html#2026090702", "n": ""}, {"id": 134, "d": "2026-09-09", "w": "水", "m": "2026-09", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#214", "v": "確定", "t": "Dive #214 ダイビング講習の販売のあり方に関する思考", "u": "https://orzbruford.jp/202609/09.html#2026090901", "n": ""}, {"id": 135, "d": "2026-09-12", "w": "土", "m": "2026-09", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#215", "v": "確定", "t": "Dive #215 Dive #215 Understanding Scuba Diving Accident Reports by Divers Alert Network", "u": "https://orzbruford.jp/202609/12.html#2026091201", "n": "タイトル内Dive番号二重記載"}, {"id": 136, "d": "2026-09-16", "w": "水", "m": "2026-09", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#216", "v": "確定", "t": "Dive #216 障がい者ダイビングと医学的評価と受け入れ側の判断 〜うつ病からスクーバダイビング再開までを例に〜", "u": "https://orzbruford.jp/202609/16.html#2026091601", "n": ""}, {"id": 137, "d": "2026-09-17", "w": "木", "m": "2026-09", "c": "4", "cn": "バディダイブ・講習・スキル・潜り方", "s": "", "dn": "#217", "v": "確定", "t": "Dive #217 バディダイブの潜水中のプロセス", "u": "https://orzbruford.jp/202609/17.html#2026091701", "n": ""}, {"id": 138, "d": "2026-09-18", "w": "金", "m": "2026-09", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#218", "v": "確定", "t": "Dive #218 ダイバーとしての個人史 #5 最初の NAUI ITC へのチャレンジと坂口くん", "u": "https://orzbruford.jp/202609/18.html#2026091801", "n": "「個人史 #5」重複"}, {"id": 139, "d": "2026-09-20", "w": "日", "m": "2026-09", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#219", "v": "確定", "t": "Dive #219 The Current World of Diving 〜ダイビングが他のレジャーと比べて不利な点〜", "u": "https://orzbruford.jp/202609/20.html#2026092001", "n": ""}, {"id": 140, "d": "2026-09-21", "w": "月", "m": "2026-09", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#220", "v": "確定", "t": "Dive #220 暫定的に、今後原則としてゲスト、お客さんという言葉を使わない方針にした", "u": "https://orzbruford.jp/202609/21.html#2026092101", "n": ""}, {"id": 141, "d": "2026-09-24", "w": "木", "m": "2026-09", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#221", "v": "確定", "t": "Dive #221 その後のみんなのことと、なんだかんだで全力で駆け抜けてきたなと思ったのと", "u": "https://orzbruford.jp/202609/24.html#2026092401", "n": ""}, {"id": 142, "d": "2026-09-26", "w": "土", "m": "2026-09", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#222", "v": "確定", "t": "Dive #222 ぼくの事故調査フレームワーク", "u": "https://orzbruford.jp/202609/26.html#2026092601", "n": ""}, {"id": 143, "d": "2026-09-28", "w": "月", "m": "2026-09", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#223", "v": "確定", "t": "Dive #223 リトレーニングに向けて診断書を Getした", "u": "https://orzbruford.jp/202609/28.html#2026092801", "n": ""}, {"id": 144, "d": "2026-09-29", "w": "火", "m": "2026-09", "c": "4", "cn": "バディダイブ・講習・スキル・潜り方", "s": "", "dn": "#224", "v": "確定", "t": "Dive #224 バディダイブを始めるときに", "u": "https://orzbruford.jp/202609/29.html#2026092901", "n": "Dive番号重複(#224)"}, {"id": 145, "d": "2026-10-06", "w": "火", "m": "2026-10", "c": "4", "cn": "バディダイブ・講習・スキル・潜り方", "s": "", "dn": "#224", "v": "確定", "t": "Dive #224 Open Water I  を取った後にツアーで教えてもらっていたことの一例", "u": "https://orzbruford.jp/202610/06.html#2026100601", "n": "Dive番号重複(#224) / Open Water I の後に連続スペース"}, {"id": 146, "d": "2026-10-08", "w": "木", "m": "2026-10", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#225", "v": "確認済", "t": "Dive #225 屈辱の日", "u": "https://orzbruford.jp/202610/08.html#2026100801", "n": "URL確認済(#再トレーニング #須磨2026 #臥薪嘗胆 #再起の誓い)"}, {"id": 147, "d": "2026-10-08", "w": "木", "m": "2026-10", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#226", "v": "確認済", "t": "Dive #226 ウォリアーモード発動", "u": "https://orzbruford.jp/202610/08.html#2026100802", "n": "URL確認済(#再トレーニング #須磨2026 #臥薪嘗胆 #再起の誓い／参照ログ#246)"}, {"id": 148, "d": "2026-10-14", "w": "水", "m": "2026-10", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#227", "v": "確定", "t": "Dive #227 長女", "u": "https://orzbruford.jp/202610/14.html#2026101401", "n": ""}, {"id": 149, "d": "2026-10-16", "w": "金", "m": "2026-10", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "", "dn": "#228", "v": "確定", "t": "Dive #228 Scuba Pro のプルノブが 1 つ届く", "u": "https://orzbruford.jp/202610/16.html#2026101601", "n": ""}, {"id": 150, "d": "2026-10-18", "w": "日", "m": "2026-10", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#229", "v": "確定", "t": "Dive #229 MSD 初日と須磨 2026、そして Open Water コース", "u": "https://orzbruford.jp/202610/18.html#2026101801", "n": ""}, {"id": 151, "d": "2026-10-19", "w": "月", "m": "2026-10", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#230", "v": "確認済", "t": "Dive #230 ただやる", "u": "https://orzbruford.jp/202610/19.html#2026101901", "n": "URL確認済(#障がいとダイビング #障がい者ダイビング #ダイバー復帰計画)"}, {"id": 152, "d": "2026-10-21", "w": "水", "m": "2026-10", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#231", "v": "仮", "t": "Dive #231 NO BORDER, ONE MIND", "u": "https://orzbruford.jp/202610/21.html#2026102101", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 153, "d": "2026-10-22", "w": "木", "m": "2026-10", "c": "4", "cn": "バディダイブ・講習・スキル・潜り方", "s": "", "dn": "#232", "v": "確定", "t": "Dive #232 超個人的なぼくの好きなダイビングスタイルの話", "u": "https://orzbruford.jp/202610/22.html#2026102201", "n": ""}, {"id": 154, "d": "2026-10-24", "w": "土", "m": "2026-10", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "#233", "v": "確定", "t": "Dive #233 絵日記 GULL Super Mew サンシャインオレンジが届いた", "u": "https://orzbruford.jp/202610/24.html#2026102401", "n": ""}, {"id": 155, "d": "2026-10-26", "w": "月", "m": "2026-10", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "#234", "v": "確認済", "t": "Dive #234 絵日記 明日のために", "u": "https://orzbruford.jp/202610/26.html#2026102601", "n": "URL確認済(#アダプティブ・スクーバ・ダイビング #再トレーニング／自己カルテ作成)"}, {"id": 156, "d": "2026-10-26", "w": "月", "m": "2026-10", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#235", "v": "確認済", "t": "Dive #235 でも遠くない未来にやってくるであろうこと", "u": "https://orzbruford.jp/202610/26.html#2026102602", "n": "URL確認済(#アダプティブ・スクーバ・ダイビング #再トレーニング #再起に向けて)"}, {"id": 157, "d": "2026-10-27", "w": "火", "m": "2026-10", "c": "4", "cn": "バディダイブ・講習・スキル・潜り方", "s": "", "dn": "#236", "v": "確定", "t": "Dive #236 Open Water の講習がよくできてるなと改めて思った話", "u": "https://orzbruford.jp/202610/27.html#2026102701", "n": ""}, {"id": 158, "d": "2026-10-28", "w": "水", "m": "2026-10", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "#237", "v": "確認済", "t": "Dive #237 絵日記 だめかも知れないけれど", "u": "https://orzbruford.jp/202610/28.html#2026102801", "n": "URL確認済(#アダプティブダイビング #障害者ダイビング #須磨202610 #シニアダイビング #再トレーニング)"}, {"id": 159, "d": "2026-10-28", "w": "水", "m": "2026-10", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#238", "v": "確認済", "t": "Dive #238 8 日の整理ができた", "u": "https://orzbruford.jp/202610/28.html#2026102802", "n": "URL確認済(#アダプティブダイビング #須磨202610／検証カルテ・ログブック整理)"}, {"id": 160, "d": "2026-10-30", "w": "金", "m": "2026-10", "c": "5", "cn": "串本日記・現地活動・再トレーニング・アダプティブ・イベント", "s": "", "dn": "#239", "v": "確認済", "t": "Dive #239 遠からずやってくるかもしれない未来", "u": "https://orzbruford.jp/202610/30.html#2026103001", "n": "URL確認済(#アダプティブスクーバダイビング #レスキュートレーニング／AI生成画像)"}, {"id": 161, "d": "2026-10-31", "w": "土", "m": "2026-10", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "#240", "v": "確定", "t": "Dive #240 絵日記 やってくれるって！！", "u": "https://orzbruford.jp/202610/31.html#2026103101", "n": ""}, {"id": 162, "d": "2026-11-03", "w": "火", "m": "2026-11", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#241", "v": "確定", "t": "Dive #241 伝わらない悩み 〜バルブは全開が合言葉！！〜", "u": "https://orzbruford.jp/202611/03.html#2026110301", "n": ""}, {"id": 163, "d": "2026-11-03", "w": "火", "m": "2026-11", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#242", "v": "確定", "t": "Dive #242 注意力が足りないで済ませられない理由", "u": "https://orzbruford.jp/202611/03.html#2026110302", "n": ""}, {"id": 164, "d": "2026-11-04", "w": "水", "m": "2026-11", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "", "v": "仮", "t": "あるものを好きになるということ", "u": "https://orzbruford.jp/202611/04.html#2026110401", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 165, "d": "2026-11-04", "w": "水", "m": "2026-11", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#243", "v": "確定", "t": "Dive #243 そろそろ客って立場のダイバーは準備し始めたほうがいいかも", "u": "https://orzbruford.jp/202611/04.html#2026110402", "n": ""}, {"id": 166, "d": "2026-11-05", "w": "木", "m": "2026-11", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#244", "v": "確定", "t": "Dive #244 ぼくにとってのレスキュースキル", "u": "https://orzbruford.jp/202611/05.html#2026110501", "n": ""}, {"id": 167, "d": "2026-11-06", "w": "金", "m": "2026-11", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#245", "v": "確定", "t": "Dive #245 ダイブコンピューターがあるのになぜダイブテーブルの教えてきたのか", "u": "https://orzbruford.jp/202611/06.html#2026110601", "n": "「ダイブテーブルの教えてきた」表記"}, {"id": 168, "d": "2026-11-08", "w": "日", "m": "2026-11", "c": "4", "cn": "バディダイブ・講習・スキル・潜り方", "s": "", "dn": "#246", "v": "確定", "t": "Dive #246 テックダイバーさんがネタを募集していたので提供してみた", "u": "https://orzbruford.jp/202611/08.html#2026110801", "n": ""}, {"id": 169, "d": "2026-11-11", "w": "水", "m": "2026-11", "c": "4", "cn": "バディダイブ・講習・スキル・潜り方", "s": "", "dn": "#247", "v": "確定", "t": "Dive #247 バディダイブに始まるジャーナリングぽいあれこれ", "u": "https://orzbruford.jp/202611/11.html#2026111101", "n": ""}, {"id": 170, "d": "2026-11-12", "w": "木", "m": "2026-11", "c": "8", "cn": "AI 創作・キャラクター・人物像の整理", "s": "", "dn": "", "v": "確定", "t": "大規模言語モデルによるマンガ生成のあれこれ", "u": "https://orzbruford.jp/202611/12.html#2026111201", "n": ""}, {"id": 171, "d": "2026-11-15", "w": "日", "m": "2026-11", "c": "4", "cn": "バディダイブ・講習・スキル・潜り方", "s": "", "dn": "#248", "v": "確定", "t": "Dive #248 バディダイブの布教", "u": "https://orzbruford.jp/202611/15.html#2026111501", "n": ""}, {"id": 172, "d": "2026-11-16", "w": "月", "m": "2026-11", "c": "4", "cn": "バディダイブ・講習・スキル・潜り方", "s": "", "dn": "#249", "v": "確定", "t": "Dive #249 「自分ダイビング上手くなってきたな」って思ったのは講習込みで何本目くらいからですか？", "u": "https://orzbruford.jp/202611/16.html#2026111601", "n": ""}, {"id": 173, "d": "2026-11-18", "w": "水", "m": "2026-11", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#250", "v": "確定", "t": "Dive #250 ダイビングの世界全てに対する憎悪を threads へ書き込んでいる人を見て", "u": "https://orzbruford.jp/202611/18.html#2026111801", "n": ""}, {"id": 174, "d": "2026-11-19", "w": "木", "m": "2026-11", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#251", "v": "確定", "t": "Dive #251 ダイビング初期費用の振り返りとダイビング持続性", "u": "https://orzbruford.jp/202611/19.html#2026111901", "n": ""}, {"id": 175, "d": "2026-11-21", "w": "土", "m": "2026-11", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "ダイバーとしての個人史", "dn": "#252", "v": "確定", "t": "Dive #252 ダイバーとしての個人史 #5 待つこと・見守ること・我慢することを指導された日", "u": "https://orzbruford.jp/202611/21.html#2026112101", "n": "「個人史 #5」重複"}, {"id": 176, "d": "2026-11-21", "w": "土", "m": "2026-11", "c": "3", "cn": "個人史・回想・師匠や仲間との記憶", "s": "", "dn": "#253", "v": "確定", "t": "Dive #253 ぼくにとって認定の意味の変遷", "u": "https://orzbruford.jp/202611/21.html#2026112102", "n": ""}, {"id": 177, "d": "2026-11-22", "w": "日", "m": "2026-11", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#254", "v": "確定", "t": "Dive #254 ダイビングショップは指導団体のフランチャイズチェーンではないですよ？", "u": "https://orzbruford.jp/202611/22.html#2026112201", "n": ""}, {"id": 178, "d": "2026-11-23", "w": "月", "m": "2026-11", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#255", "v": "仮", "t": "Dive #255 昨今忘れ去られていること", "u": "https://orzbruford.jp/202611/23.html#2026112301", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 179, "d": "2026-11-24", "w": "火", "m": "2026-11", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#256", "v": "仮", "t": "Dive #256 ある日外洋ポイントで", "u": "https://orzbruford.jp/202611/24.html#2026112401", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 180, "d": "2026-11-24", "w": "火", "m": "2026-11", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#257", "v": "確定", "t": "Dive #257 フォーメーションシステムについて", "u": "https://orzbruford.jp/202611/24.html#2026112402", "n": ""}, {"id": 181, "d": "2026-11-24", "w": "火", "m": "2026-11", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#258", "v": "確定", "t": "Dive #258 客なのにスタッフとして利用される問題", "u": "https://orzbruford.jp/202611/24.html#2026112403", "n": ""}, {"id": 182, "d": "2026-11-24", "w": "火", "m": "2026-11", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#259", "v": "仮", "t": "Dive #259 凹むことを知ってる人は", "u": "https://orzbruford.jp/202611/24.html#2026112404", "n": "本文未確認(検索未登録)のため仮分類 / 元HTMLクラスlast_close_item(同日最終#260前)"}, {"id": 183, "d": "2026-11-24", "w": "火", "m": "2026-11", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#260", "v": "確定", "t": "Dive #260 俳優の木村文乃さんがレクリエーショナルダイビングプロフェッショナルへの意欲を見せていらっしゃるらしい", "u": "https://orzbruford.jp/202611/24.html#2026112405", "n": "Dive番号重複(#260)"}, {"id": 184, "d": "2026-11-26", "w": "木", "m": "2026-11", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#260", "v": "確定", "t": "Dive #260 ディープダイブに対するぼくの本音", "u": "https://orzbruford.jp/202611/26.html#2026112601", "n": "Dive番号重複(#260)"}, {"id": 185, "d": "2026-11-27", "w": "金", "m": "2026-11", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#261", "v": "確定", "t": "Dive #261 世界で一番有名かも知れないパニックダイバーの動画について", "u": "https://orzbruford.jp/202611/27.html#2026112701", "n": ""}, {"id": 186, "d": "2026-11-28", "w": "土", "m": "2026-11", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#262", "v": "仮", "t": "Dive #262 喧嘩", "u": "https://orzbruford.jp/202611/28.html#2026112801", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 187, "d": "2026-11-28", "w": "土", "m": "2026-11", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#263", "v": "確定", "t": "Dive #263 ラッシュガードのダイバーに対する有効性と IPE への影響を考える", "u": "https://orzbruford.jp/202611/28.html#2026112802", "n": ""}, {"id": 188, "d": "2026-12-02", "w": "水", "m": "2026-12", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "#264", "v": "確定", "t": "Dive #264 ただいま", "u": "https://orzbruford.jp/202612/02.html#2026120201", "n": ""}, {"id": 189, "d": "2026-12-05", "w": "土", "m": "2026-12", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "#265", "v": "確定", "t": "Dive #265 絵日記 2026/10/08 (Thu) まるでモルディブみたい", "u": "https://orzbruford.jp/202612/05.html#2026120501", "n": ""}, {"id": 190, "d": "2026-12-06", "w": "日", "m": "2026-12", "c": "10", "cn": "サイト運営・医療記録・日常・読書・その他", "s": "", "dn": "#266", "v": "確定", "t": "Dive #266 今の時期なんつったって温泉ですよね温泉", "u": "https://orzbruford.jp/202612/06.html#2026120601", "n": ""}, {"id": 191, "d": "2026-12-08", "w": "火", "m": "2026-12", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "エアーステーション", "dn": "#267", "v": "確定", "t": "Dive #267 エアーステーション再び", "u": "https://orzbruford.jp/202612/08.html#2026120801", "n": ""}, {"id": 192, "d": "2026-12-09", "w": "水", "m": "2026-12", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "", "v": "仮", "t": "ネットでよく観る風景", "u": "https://orzbruford.jp/202612/09.html#2026120901", "n": "本文未確認(検索未登録)のため仮分類"}, {"id": 193, "d": "2026-12-10", "w": "木", "m": "2026-12", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#268", "v": "確定", "t": "Dive #268 インストラクターをインストラクターとして使っていいのよ？の話", "u": "https://orzbruford.jp/202612/10.html#2026121001", "n": ""}, {"id": 194, "d": "2026-12-11", "w": "金", "m": "2026-12", "c": "6", "cn": "絵日記シリーズ", "s": "絵日記", "dn": "#269", "v": "確定", "t": "Dive #269 絵日記 2026 年 12 月 11 日（金）潜る？どうする？", "u": "https://orzbruford.jp/202612/11.html#2026121101", "n": ""}, {"id": 195, "d": "2026-12-12", "w": "土", "m": "2026-12", "c": "7", "cn": "器材・電子デバイス・資料・自作サイト／ツール", "s": "漂流対策電子デバイス", "dn": "#270", "v": "確定", "t": "Dive #270 漂流対策電子デバス (4) ACR PLBレスキューリンク400 まとめ", "u": "https://orzbruford.jp/202612/12.html#2026121201", "n": "「漂流対策電子デバス」表記"}, {"id": 196, "d": "2026-12-14", "w": "月", "m": "2026-12", "c": "2", "cn": "業界構造・指導団体・インストラクター論・ダイバー観", "s": "", "dn": "#271", "v": "確定", "t": "Dive #271 今こそ自らに問おう！！誰が自分に何をしてくれるのかではなく自分が誰に何をなすことができるのかを！！", "u": "https://orzbruford.jp/202612/14.html#2026121401", "n": ""}, {"id": 197, "d": "2026-12-23", "w": "水", "m": "2026-12", "c": "9", "cn": "内省・節目の宣言・対人・心境メモ", "s": "", "dn": "", "v": "仮", "t": "お互いの優しさが噛み合わないとき", "u": "https://orzbruford.jp/202612/23.html#2026122301", "n": "本文未確認(アクセス拒否)のため仮分類"}, {"id": 198, "d": "2026-12-27", "w": "日", "m": "2026-12", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#272", "v": "確定", "t": "Dive #272 「水深40m・残圧30bar」は生還できるのか？から始まるエア切れ談義", "u": "https://orzbruford.jp/202612/27.html#2026122701", "n": ""}, {"id": 199, "d": "2026-12-29", "w": "火", "m": "2026-12", "c": "1", "cn": "安全論・事故／インシデント解析・生理・認知飽和", "s": "", "dn": "#273", "v": "確定", "t": "Dive #273 【文献紹介】ダイバーはなぜ技量に見合わない海へ出てしまうのか", "u": "https://orzbruford.jp/202612/29.html#2026122901", "n": "元HTML曜日表記(日)≠実曜日(火)"}]</script>
+  <script>
+    (() => {
+      const controls = document.getElementById("controls-panel");
+      if (controls) controls.hidden = false;
+
+      const dataEl = document.getElementById("entries-data");
+      const allEntries = JSON.parse(dataEl.textContent);
+
+      const fQ = document.getElementById("f-q");
+      const fCat = document.getElementById("f-cat");
+      const fMonth = document.getElementById("f-month");
+      const fSeries = document.getElementById("f-series");
+      const fDive = document.getElementById("f-dive");
+      const fVerify = document.getElementById("f-verify");
+      const fView = document.getElementById("f-view");
+      const btnReset = document.getElementById("btn-reset");
+      const statusEl = document.getElementById("result-status");
+      const emptyEl = document.getElementById("empty-msg");
+      const catNav = document.getElementById("cat-nav");
+      const catContainer = document.getElementById("category-container");
+      const chronoWrap = document.getElementById("chrono-container");
+      const chronoHeading = document.getElementById("chrono-heading");
+      const chronoList = document.getElementById("chrono-list");
+      const monthBtns = Array.from(document.querySelectorAll(".month-bar-btn"));
+      const catSections = Array.from(document.querySelectorAll(".cat-section"));
+      const itemEls = Array.from(document.querySelectorAll(".entry-item"));
+
+      function loadParams() {
+        try {
+          const p = new URLSearchParams(window.location.search);
+          if (p.has("q")) fQ.value = p.get("q");
+          if (p.has("cat")) fCat.value = p.get("cat");
+          if (p.has("month")) fMonth.value = p.get("month");
+          if (p.has("series")) fSeries.value = p.get("series");
+          if (p.has("dive")) fDive.value = p.get("dive");
+          if (p.has("verify")) fVerify.value = p.get("verify");
+          if (p.has("view")) fView.value = p.get("view");
+        } catch (_) {}
+      }
+
+      function saveParams() {
+        try {
+          const p = new URLSearchParams();
+          if (fQ.value.trim()) p.set("q", fQ.value.trim());
+          if (fCat.value) p.set("cat", fCat.value);
+          if (fMonth.value) p.set("month", fMonth.value);
+          if (fSeries.value) p.set("series", fSeries.value);
+          if (fDive.value) p.set("dive", fDive.value);
+          if (fVerify.value) p.set("verify", fVerify.value);
+          if (fView.value && fView.value !== "category") p.set("view", fView.value);
+          const qs = p.toString();
+          const newUrl = window.location.pathname + (qs ? "?" + qs : "") + window.location.hash;
+          window.history.replaceState(null, "", newUrl);
+        } catch (_) {}
+      }
+
+      function makeBadge(text, cls, title) {
+        const span = document.createElement("span");
+        span.className = "badge " + cls;
+        span.textContent = text;
+        if (title) span.title = title;
+        return span;
+      }
+
+      function matches(rec, qTerms, cat, month, series, dive, verify) {
+        if (cat && rec.c !== cat) return false;
+        if (month && rec.m !== month) return false;
+        if (series && rec.s !== series) return false;
+        if (dive && (rec.dn ? "1" : "0") !== dive) return false;
+        if (verify && rec.v !== verify) return false;
+        if (qTerms.length > 0) {
+          const hay = (rec.d + " " + rec.dn + " " + rec.t + " " + rec.cn + " " + rec.s + " " + rec.n).toLowerCase();
+          for (const term of qTerms) {
+            if (!hay.includes(term)) return false;
+          }
+        }
+        return true;
+      }
+
+      function renderChrono(list, order) {
+        const sorted = list.slice().sort((a, b) => order === "desc" ? b.id - a.id : a.id - b.id);
+        chronoHeading.innerHTML = "";
+        chronoHeading.append(document.createTextNode(order === "desc" ? "時系列一覧（新しい順） " : "時系列一覧（古い順） "));
+        const countSpan = document.createElement("span");
+        countSpan.className = "cat-count";
+        countSpan.textContent = sorted.length + " 件";
+        chronoHeading.appendChild(countSpan);
+
+        chronoList.innerHTML = "";
+        const frag = document.createDocumentFragment();
+        for (const rec of sorted) {
+          const li = document.createElement("li");
+          li.className = "entry-item";
+          if (rec.n) li.title = rec.n;
+
+          const time = document.createElement("time");
+          time.className = "entry-date";
+          time.dateTime = rec.d;
+          time.textContent = rec.d + " (" + rec.w + ")";
+
+          const main = document.createElement("div");
+          main.className = "entry-main";
+
+          const a = document.createElement("a");
+          a.className = "entry-link";
+          a.href = rec.u;
+          a.textContent = rec.t;
+          main.appendChild(a);
+
+          main.appendChild(document.createTextNode(" "));
+          main.appendChild(makeBadge(rec.c + ". " + rec.cn.split("・")[0], "badge-series", rec.cn));
+
+          if (rec.s) {
+            main.appendChild(document.createTextNode(" "));
+            main.appendChild(makeBadge(rec.s, "badge-series"));
+          }
+          if (rec.v === "確認済") {
+            main.appendChild(document.createTextNode(" "));
+            main.appendChild(makeBadge("確認済", "badge-verified", "本文・カテゴリタグ確認済"));
+          } else if (rec.v === "仮") {
+            main.appendChild(document.createTextNode(" "));
+            main.appendChild(makeBadge("仮", "badge-provisional", "本文未確認のため仮分類"));
+          }
+
+          li.appendChild(time);
+          li.appendChild(main);
+          frag.appendChild(li);
+        }
+        chronoList.appendChild(frag);
+      }
+
+      function applyFilters() {
+        const qRaw = fQ.value.trim().toLowerCase();
+        const qTerms = qRaw ? qRaw.split(/[\s\u3000]+/).filter(Boolean) : [];
+        const cat = fCat.value;
+        const month = fMonth.value;
+        const series = fSeries.value;
+        const dive = fDive.value;
+        const verify = fVerify.value;
+        const view = fView.value;
+
+        monthBtns.forEach(btn => {
+          btn.classList.toggle("is-active", btn.dataset.monthPick === month && month !== "");
+        });
+
+        const matchedIds = new Set();
+        const matchedEntries = [];
+        for (const rec of allEntries) {
+          if (matches(rec, qTerms, cat, month, series, dive, verify)) {
+            matchedIds.add(String(rec.id));
+            matchedEntries.push(rec);
+          }
+        }
+
+        const totalMatched = matchedEntries.length;
+        statusEl.textContent = "表示中: " + totalMatched + " / " + allEntries.length + " 件";
+        emptyEl.hidden = totalMatched > 0;
+
+        if (view === "category") {
+          catContainer.hidden = totalMatched === 0;
+          catNav.hidden = false;
+          chronoWrap.hidden = true;
+
+          const perCat = {};
+          for (const el of itemEls) {
+            const ok = matchedIds.has(el.dataset.id);
+            el.hidden = !ok;
+            if (ok) {
+              perCat[el.dataset.cat] = (perCat[el.dataset.cat] || 0) + 1;
+            }
+          }
+          for (const sec of catSections) {
+            const cid = sec.dataset.catSection;
+            const c = perCat[cid] || 0;
+            sec.hidden = c === 0;
+            const badge = sec.querySelector("[data-cat-count]");
+            if (badge) badge.textContent = c + " 件";
+          }
+        } else {
+          catContainer.hidden = true;
+          catNav.hidden = true;
+          chronoWrap.hidden = totalMatched === 0;
+          if (totalMatched > 0) renderChrono(matchedEntries, view);
+        }
+
+        saveParams();
+      }
+
+      [fQ, fCat, fMonth, fSeries, fDive, fVerify, fView].forEach(el => {
+        el.addEventListener("input", applyFilters);
+        el.addEventListener("change", applyFilters);
+      });
+
+      monthBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const m = btn.dataset.monthPick;
+          fMonth.value = (fMonth.value === m) ? "" : m;
+          applyFilters();
+        });
+      });
+
+      btnReset.addEventListener("click", () => {
+        fQ.value = "";
+        fCat.value = "";
+        fMonth.value = "";
+        fSeries.value = "";
+        fDive.value = "";
+        fVerify.value = "";
+        fView.value = "category";
+        applyFilters();
+      });
+
+      loadParams();
+      applyFilters();
+    })();
+  </script>
+</body>
+
+</html>
+
+<!--
+コメントアウトされていた項目（非公開メモ 4 件）:
+  2026-01-06 (火) | dive #??? 論考スクーバ・ダイビングとは何か : 序章 オープンウォーターのマニュアルが処分されていることの意味するもの (整理中) | (リンクなし) [リンクなし・整理中メモ]
+  2026-04-22 (水) | Dive #151 Dive #151 2009 年 11 月 16 日 ダイビング船スタイル船舶事故調査報告書 | https://orzbruford.jp/202604/22.html#2026042201 [タイトル内Dive番号二重記載 / 元HTML曜日表記(月)≠実曜日(水) / コメントアウト]
+  2026-04-24 (金) | Dive #152 令和8年4月11日 青の洞窟スキンダイバー遭難インシデント分析報告 | https://orzbruford.jp/202604/24.html#2026042401
+  2026-06-09 (火) | Dive #164 ぼくはダメなやつなんです | https://orzbruford.jp/202606/09.html#2026060901 [元HTMLのbaseパス(202601/)を202606/に補正]
+-->
